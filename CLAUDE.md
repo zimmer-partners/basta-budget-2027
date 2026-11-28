@@ -22,7 +22,7 @@
 - Zahlen primär aus dem Budgetbericht.
 - **Jede andere Quelle immer nennen.**
 - Ohne Rückfrage verwendbar:
-  - `Archiv/`: Bericht der Finanzkommission zum Budget 2027 vom 19.11.2026 (zwei identische Dateien) und Medienmitteilung des Regierungsrats vom 10.09.2026.
+  - `archive/`: Bericht der Finanzkommission zum Budget 2027 vom 19.11.2026 (zwei identische Dateien) und Medienmitteilung des Regierungsrats vom 10.09.2026.
   - Offizielle Quellen des Kantons Basel-Stadt, grosserrat.bs.ch, admin.ch.
   - Wikipedia, auch für Zahlen. Dabei die angegebenen Primärquellen recherchieren, prüfen und mitnennen. Ist eine Zahl dort nicht belegt, offen sagen.
 - Bei anderen Quellen und in Zweifelsfällen zuerst fragen.
