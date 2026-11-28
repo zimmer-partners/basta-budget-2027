@@ -9,11 +9,11 @@
 - Offene Punkte als Frage formulieren statt Motive oder Wirkungen zu unterstellen.
 
 ## Zentrale Quelle
-- `Budgetbericht Kanton Basel-Stadt 2027.pdf` (Wurzelverzeichnis, 368 PDF-Seiten).
+- `sources/Budgetbericht Kanton Basel-Stadt 2027.pdf` (368 PDF-Seiten).
 - Er ist der Bericht des Regierungsrats an den Grossen Rat. Der darin enthaltene Grossratsbeschluss ist ein **Entwurf**.
 
 ## BastA-Grundlage
-- `BastA-Wahlplattform 2026.pdf` (Wurzelverzeichnis, 25 Seiten): **Entwurf** für ein Grundsatzpapier.
+- `sources/BastA-Wahlplattform 2026.pdf` (25 Seiten): **Entwurf** für ein Grundsatzpapier.
 - Dient als Orientierung für Kritik und Schwerpunkte. Bei Bezug darauf mit Seitenzahl zitieren und als Entwurf kennzeichnen.
 - Der BastA keine Positionen zuschreiben, die nicht belegt sind. Eigene Argumentationsvorschläge als solche kennzeichnen.
 - Sachbehauptungen und Zahlen aus der Plattform nicht ungeprüft als Fakten verwenden.
