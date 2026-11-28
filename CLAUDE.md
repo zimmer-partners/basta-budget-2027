@@ -52,6 +52,15 @@
 - Einheit und Bezugsgrösse nennen (Fr. / Mio. Fr.; Budget, Rechnung oder Finanzplan; Jahr).
 - Tabellen mit `pdftotext -layout` auslesen. Bei unklarem Layout die Seite visuell prüfen.
 
+## Dokumente und Git
+- Zusammenfassungen und andere Dokumente stets in Markdown erstellen und unter `docs/` (im Projektwurzelverzeichnis) ablegen.
+- Auch dort gelten die Regeln zu Quellen, Zitaten und Nicht-Spekulieren.
+- Versionierung stets mit Git. Remote: `origin` (`zimmer-partners/basta-budget-2027` auf GitHub).
+- Bei sinnvollen Zwischenständen ohne Rückfrage committen.
+- Commits in angemessener Grösse: ein Commit pro in sich geschlossener Änderung. Unabhängige Änderungen trennen, keine Kleinstschritte.
+- Nur die zur Änderung gehörenden Dateien committen. Commit-Nachrichten kurz, auf Deutsch.
+- Pushen nur auf Anweisung.
+
 ## Formate
 - Kein Standardformat (z. B. Votum, Fraktionspapier, Fragen an den Regierungsrat, Budgetantrag).
 - Im konkreten Fall nach dem Format fragen und dazu beraten.
