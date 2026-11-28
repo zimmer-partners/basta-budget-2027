@@ -62,6 +62,8 @@
 - Commits in angemessener Grösse: ein Commit pro in sich geschlossener Änderung. Unabhängige Änderungen trennen, keine Kleinstschritte.
 - Nur die zur Änderung gehörenden Dateien committen. Commit-Nachrichten kurz, auf Deutsch.
 - Selbständig nach `origin` pushen.
+- Das Repository ist öffentlich, `docs/` erscheint auf GitHub Pages. Sofortiges Pushen ist in Ordnung, da bisher keine schützenswerten Daten vorliegen.
+- Kommen schützenswerte Daten hinzu: vor Commit und Push melden und das Vorgehen gemeinsam besprechen.
 
 ## Session-Notizen
 - Bittet die Person, «Clear» vorzubereiten, eine Session-Notiz in Markdown unter `sessions/` (im Projektwurzelverzeichnis) anlegen.
