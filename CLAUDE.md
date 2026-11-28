@@ -63,6 +63,14 @@
 - Nur die zur Änderung gehörenden Dateien committen. Commit-Nachrichten kurz, auf Deutsch.
 - Selbständig nach `origin` pushen.
 
+## Session-Notizen
+- Bittet die Person, «Clear» vorzubereiten, eine Session-Notiz in Markdown unter `sessions/` (im Projektwurzelverzeichnis) anlegen.
+- Dateiname: `JJJJ-MM-TT-HHMM-thema.md`.
+- Inhalt: Auftrag, Erledigtes, Entscheide, offene Punkte, nächste Schritte, relevante Dateien und Quellen.
+- So schreiben, dass eine neue Session ohne Vorwissen weiterarbeiten kann.
+- Notiz committen und pushen.
+- Zu Beginn einer neuen Session die neueste Notiz lesen.
+
 ## Formate
 - Kein Standardformat (z. B. Votum, Fraktionspapier, Fragen an den Regierungsrat, Budgetantrag).
 - Im konkreten Fall nach dem Format fragen und dazu beraten.
