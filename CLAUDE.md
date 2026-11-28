@@ -47,19 +47,21 @@
 - Eigene Berechnungen als solche kennzeichnen und den Rechenweg angeben.
 
 ## Zitieren und prüfen
-- Jede Zahl mit Fundstelle angeben: gedruckte Seitenzahl, z. B. «Budgetbericht, S. 13».
-- PDF-Seite = gedruckte Seite + 2 (stichprobenweise geprüft).
+- Jede Zahl mit Fundstelle angeben, z. B. «Budgetbericht, S. 13».
+- Seitenangaben bei allen Dokumenten immer nach den **im Dokument gedruckten Seitenzahlen**, nie nach der Zählung des PDF-Viewers.
+- Nur zum Auffinden im Budgetbericht: PDF-Seite = gedruckte Seite + 2 (stichprobenweise geprüft).
 - Einheit und Bezugsgrösse nennen (Fr. / Mio. Fr.; Budget, Rechnung oder Finanzplan; Jahr).
 - Tabellen mit `pdftotext -layout` auslesen. Bei unklarem Layout die Seite visuell prüfen.
 
 ## Dokumente und Git
 - Zusammenfassungen und andere Dokumente stets in Markdown erstellen und unter `docs/` (im Projektwurzelverzeichnis) ablegen.
+- Falls sinnvoll, Unterverzeichnisse für thematische Cluster anlegen.
 - Auch dort gelten die Regeln zu Quellen, Zitaten und Nicht-Spekulieren.
 - Versionierung stets mit Git. Remote: `origin` (`zimmer-partners/basta-budget-2027` auf GitHub).
 - Bei sinnvollen Zwischenständen ohne Rückfrage committen.
 - Commits in angemessener Grösse: ein Commit pro in sich geschlossener Änderung. Unabhängige Änderungen trennen, keine Kleinstschritte.
 - Nur die zur Änderung gehörenden Dateien committen. Commit-Nachrichten kurz, auf Deutsch.
-- Pushen nur auf Anweisung.
+- Selbständig nach `origin` pushen.
 
 ## Formate
 - Kein Standardformat (z. B. Votum, Fraktionspapier, Fragen an den Regierungsrat, Budgetantrag).
