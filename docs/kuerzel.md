@@ -37,13 +37,14 @@ Verzeichnis der Kürzel, mit denen in diesem Projekt Dokumente zitiert werden. N
 | Kürzel | Dokument | Seitenangabe | Ablage / Zugang |
 |---|---|---|---|
 | **EFD** | Eidgenössisches Finanzdepartement: Q&A zur Umsetzung der OECD/G20-Mindestbesteuerung in der Schweiz, April 2023 (Stand vor der Volksabstimmung vom 18.06.2023) | «n/5» | `sources/`; [efd.admin.ch](https://www.efd.admin.ch/dam/de/sd-web/xv-80bgDwrK6/faq-oecd-mindessteuer-de.pdf) |
-| **ESTV** | Eidgenössische Steuerverwaltung: Webseite «Ergänzungssteuer», gelesener Stand 27.11.2026 | ohne Seitenzahlen | [estv.admin.ch](https://www.estv.admin.ch/de/ergaenzungssteuer) |
+| **ESTV** | Eidgenössische Steuerverwaltung: Webseite «Ergänzungssteuer», abgerufen am 29.11.2026 | ohne Seitenzahlen | [estv.admin.ch](https://www.estv.admin.ch/de/ergaenzungssteuer) |
 
 ## Eigene Dokumente
 
 | Dokument | Inhalt |
 |---|---|
 | [Analyse der BastA-Wahlplattform](grundlagen/analyse-wahlplattform-2026.md) | Grundlagen, zum Entwurf PF |
+| [OECD-Mindestbesteuerung und Ergänzungssteuer](grundlagen/oecd-ergaenzungssteuer.md) | Grundlagen, Erklärseite |
 | [Analyse allgemeiner Teil](budget-2027/analyse-allgemeiner-teil.md) | BB S. 1–37 |
 | [OECD-Mehreinnahmen und Standortförderungsfonds](budget-2027/oecd-mehreinnahmen-standortfonds.md) | Einzelbefund |
 

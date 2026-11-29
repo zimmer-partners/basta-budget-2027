@@ -8,6 +8,8 @@ title: OECD-Mehreinnahmen und Standortförderungsfonds
 
 Stand: 29.11.2026. Beträge in Mio. Franken, wenn nicht anders vermerkt.
 
+Grundbegriffe erklärt die Seite [OECD-Mindestbesteuerung und Ergänzungssteuer](../grundlagen/oecd-ergaenzungssteuer.md).
+
 ## Zitierte Dokumente
 
 Jede Seitenangabe trägt das Kürzel ihres Dokuments. Vollständiges [Kürzelverzeichnis](../kuerzel.md).
