@@ -43,6 +43,7 @@ Verzeichnis der Kürzel, mit denen in diesem Projekt Dokumente zitiert werden. N
 
 | Dokument | Inhalt |
 |---|---|
+| [Offene, interessante Fragen](offene-fragen.md) | Laufende Liste |
 | [Analyse der BastA-Wahlplattform](grundlagen/analyse-wahlplattform-2026.md) | Grundlagen, zum Entwurf PF |
 | [OECD-Mindestbesteuerung und Ergänzungssteuer](grundlagen/oecd-ergaenzungssteuer.md) | Grundlagen, Erklärseite |
 | [Analyse allgemeiner Teil](budget-2027/analyse-allgemeiner-teil.md) | BB S. 1–37 |

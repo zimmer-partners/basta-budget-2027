@@ -2,6 +2,10 @@
 
 Arbeitsdokumente zum Budget 2027.
 
+## Laufend
+
+- [Offene, interessante Fragen](offene-fragen.md)
+
 ## Grundlagen
 
 - [Kürzel und Dokumente](kuerzel.md)
