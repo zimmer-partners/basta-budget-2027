@@ -22,6 +22,7 @@
 - Zahlen primär aus dem Budgetbericht.
 - **Jede andere Quelle immer nennen.**
 - Ohne Rückfrage verwendbar:
+  - `sources/Q&A zur Umsetzung der OECD, G20-Mindestbesteuerung in der Schweiz 2023-04-efd.pdf`: Q&A des Eidgenössischen Finanzdepartements, April 2023.
   - `archive/`: Bericht der Finanzkommission zum Budget 2027 vom 19.11.2026 (zwei identische Dateien) und Medienmitteilung des Regierungsrats vom 10.09.2026.
   - Offizielle Quellen des Kantons Basel-Stadt, grosserrat.bs.ch, admin.ch.
   - Wikipedia, auch für Zahlen. Dabei die angegebenen Primärquellen recherchieren, prüfen und mitnennen. Ist eine Zahl dort nicht belegt, offen sagen.
@@ -50,6 +51,7 @@
 - Jede Zahl mit Fundstelle angeben, z. B. «Budgetbericht, S. 13».
 - Seitenangaben bei allen Dokumenten immer nach den **im Dokument gedruckten Seitenzahlen**, nie nach der Zählung des PDF-Viewers.
 - Bei jeder Seitenangabe direkt angeben, auf welches Dokument sie sich bezieht, im Chat wie in Dokumenten, auch in Tabellen und bei Wiederholungen. Kürzel sind zulässig, wenn sie erklärt sind (z. B. «BB S. 13»).
+- Die Kürzel werden in `docs/kuerzel.md` gepflegt. Neue Dokumente (Quellen und eigene) dort einordnen und die Kürzel daraus verwenden.
 - Nur zum Auffinden im Budgetbericht: PDF-Seite = gedruckte Seite + 2 (stichprobenweise geprüft).
 - Einheit und Bezugsgrösse nennen (Fr. / Mio. Fr.; Budget, Rechnung oder Finanzplan; Jahr).
 - Tabellen mit `pdftotext -layout` auslesen. Bei unklarem Layout die Seite visuell prüfen.
