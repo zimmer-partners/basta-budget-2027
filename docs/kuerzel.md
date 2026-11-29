@@ -22,7 +22,37 @@ Verzeichnis der Kürzel, mit denen in diesem Projekt Dokumente zitiert werden. N
 |---|---|---|---|
 | **PF** | BastA-Wahlplattform 2026, **Entwurf** für ein Grundsatzpapier | gedruckte Seitenzahl (PF S. 2–25; Umschlag ohne Zahl) | `sources/` |
 
-## Basler Standortpaket und Steuergesetz
+## Gesetzessammlung
+
+| Kürzel | Dokument | Seitenangabe | Ablage / Zugang |
+|---|---|---|---|
+| **SG** | Systematische Gesetzessammlung Basel-Stadt (offizielle Quelle). Zitiert mit Erlassnummer, Paragraf und bei Bedarf Stand, z. B. «SG 910.200, § 5k». | Paragraf statt Seite | [gesetzessammlung.bs.ch](https://www.gesetzessammlung.bs.ch/) |
+
+| Erlassnummer | Erlass | Kurzname |
+|---|---|---|
+| [610.100](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/610.100) | Gesetz über den kantonalen Finanzhaushalt | FHG |
+| [640.100](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/640.100) | Gesetz über die direkten Steuern (Steuergesetz) | StG |
+| [910.200](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/910.200) | Standortförderungsgesetz | StaföG |
+| [910.210](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/910.210) | Verordnung zum Standortförderungsgesetz | StaföV |
+
+Weitere Erlasse zu einzelnen Fonds stehen im [Fondsverzeichnis](grundlagen/fonds.md), Abschnitt 8.
+
+## Rechnung
+
+| Kürzel | Dokument | Seitenangabe | Ablage / Zugang |
+|---|---|---|---|
+| **JB** | Jahresbericht 2025 des Kantons Basel-Stadt, mit Jahresrechnung | gedruckte Seitenzahl (PDF-Seite = gedruckte Seite + 2, an den zitierten Seiten geprüft) | [media.bs.ch](https://media.bs.ch/original_file/fc85e1a406f662bdb998217907f5f195e0f74029/jahresbericht-2025.pdf); [Übersichtsseite](https://www.bs.ch/regierungsrat/berichte-des-regierungsrates) |
+| – | Anhänge zum Budgetbericht 2027 | bisher nicht zitiert; nur nach «Fonds» durchsucht (kein Treffer) | [media.bs.ch](https://media.bs.ch/original_file/f6ac9d44580cf1dc5c453e0406e8b23ca4a0ecc6/anhang-zum-budgetbericht-2027.pdf) |
+
+## Innovationsförderung 2023/24–2030 (Standortförderungsfonds)
+
+| Kürzel | Dokument | Seitenangabe | Ablage / Zugang |
+|---|---|---|---|
+| **IF-RS** | Ratschlag «Stärkung der Innovationsförderung Basel-Stadt 2023/24 bis 2030», 23.0719.01, 28.06.2023 | «Seite n/65» | [bs-docs](https://bs-docs.oio.ch/pdf/23.0719.01) |
+| **IF-WAK** | Bericht der Wirtschafts- und Abgabekommission dazu, 23.0719.02, 20.11.2023 | «Seite n/10» | [bs-docs](https://bs-docs.oio.ch/pdf/23.0719.02) |
+| **IF-GRB** | Grossratsbeschluss Nr. 24/03/14.1G vom 17.01.2024 | «Seite n/2» | [grosserrat.bs.ch](https://grosserrat.bs.ch/dokumente/100406/000000406568.pdf) |
+
+## Basler Standortpaket
 
 | Kürzel | Dokument | Seitenangabe | Ablage / Zugang |
 |---|---|---|---|
@@ -30,7 +60,6 @@ Verzeichnis der Kürzel, mit denen in diesem Projekt Dokumente zitiert werden. N
 | **WAK** | Bericht der Wirtschafts- und Abgabekommission dazu, 24.0790.02 | «Seite n/44» | [bs-docs](https://bs-docs.oio.ch/pdf/24.0790.02) |
 | **GRB** | Grossratsbeschluss Nr. 25/06/22G vom 05.02.2025 | «Seite n/6» | [grosserrat.bs.ch](https://grosserrat.bs.ch/dokumente/100409/000000409329.pdf) |
 | **AE** | Abstimmungserläuterungen zum 18.05.2025 | gedruckte Seitenzahl | [media.bs.ch](https://media.bs.ch/original_file/e230fa101c957c454ee7bb3414d9262f60e61047/w-a-2025-05-18-abstimmungserlaeuterungen.pdf) |
-| **SG** | Steuergesetz (Gesetz über die direkten Steuern), SG 640.100 | Paragraf statt Seite | [Gesetzessammlung](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/640.100) |
 
 ## OECD-Mindestbesteuerung (Bund)
 
@@ -44,6 +73,7 @@ Verzeichnis der Kürzel, mit denen in diesem Projekt Dokumente zitiert werden. N
 | Dokument | Inhalt |
 |---|---|
 | [Offene, interessante Fragen](offene-fragen.md) | Laufende Liste |
+| [Fonds – Verzeichnis und Abgrenzung](grundlagen/fonds.md) | Grundlagen, Referenz zu allen Fonds |
 | [Analyse der BastA-Wahlplattform](grundlagen/analyse-wahlplattform-2026.md) | Grundlagen, zum Entwurf PF |
 | [OECD-Mindestbesteuerung und Ergänzungssteuer](grundlagen/oecd-ergaenzungssteuer.md) | Grundlagen, Erklärseite |
 | [Analyse allgemeiner Teil](budget-2027/analyse-allgemeiner-teil.md) | BB S. 1–37 |
@@ -56,7 +86,10 @@ Verzeichnis der Kürzel, mit denen in diesem Projekt Dokumente zitiert werden. N
 | R / B / FP | Rechnung / Budget / Finanzplan |
 | ZBE / NZBE | zweckgebundenes / nicht zweckgebundenes Betriebsergebnis |
 | NFA | Nationaler Finanzausgleich |
-| StG | Gesetz über die direkten Steuern (Steuergesetz) |
+| StG | Gesetz über die direkten Steuern (Steuergesetz), SG 640.100 |
+| StaföG / StaföV | Standortförderungsgesetz / Verordnung dazu |
+| FHG | Finanzhaushaltgesetz |
+| WSU | Departement für Wirtschaft, Soziales und Umwelt |
 | ET | Ergänzungssteuer |
 | QDMTT | in der ESTV-Quelle: schweizerische Ergänzungssteuer |
 | IIR | in der ESTV-Quelle: internationale Ergänzungssteuer |

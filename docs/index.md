@@ -9,6 +9,7 @@ Arbeitsdokumente zum Budget 2027.
 ## Grundlagen
 
 - [Kürzel und Dokumente](kuerzel.md)
+- [Fonds – Verzeichnis und Abgrenzung](grundlagen/fonds.md)
 - [Analyse der BastA-Wahlplattform (Entwurf)](grundlagen/analyse-wahlplattform-2026.md)
 - [OECD-Mindestbesteuerung und Ergänzungssteuer (Erklärseite)](grundlagen/oecd-ergaenzungssteuer.md)
 

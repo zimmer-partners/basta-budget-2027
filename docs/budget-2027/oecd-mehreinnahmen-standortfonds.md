@@ -124,6 +124,7 @@ Der Ratschlag schreibt, es sei davon auszugehen, dass der Fonds im Fremdkapital 
 
 - **Einordnung (eigene):** Das stützt die Folgerung in der [Analyse des allgemeinen Teils](analyse-allgemeiner-teil.md), Abschnitt 5.4, wonach die Äufnung das Gesamtergebnis netto belastet.
 - **Vorbehalt:** Die Aussage ist als Annahme formuliert und stammt aus dem Stand mit einem einzigen Fonds. Der Bericht der Finanzkommission formuliert, die Äufnung werde «saldoneutral kompensiert» (FKom S. 13/72).
+- **Nachtrag aus dem Jahresbericht 2025:** Beide Fonds werden im Fremdkapital geführt (Jahresbericht 2025, JB S. 384 und 387). Ende 2025 standen darin 240.0 und 60.0, ohne Auszahlungen im Jahr 2025 (JB S. 387). Die Annahme zur Bilanzierung ist damit bestätigt. Zur Abgrenzung aller Fonds: [Fondsverzeichnis](../grundlagen/fonds.md).
 
 ## 6. Offene Fragen
 
@@ -131,7 +132,7 @@ Der Ratschlag schreibt, es sei davon auszugehen, dass der Fonds im Fremdkapital 
 2. Wie erklärt sich der Unterschied zwischen der Schätzung von 2024 und dem Budgetwert für den Mehrertrag der Steuergesetzrevision?
 3. Nach welchen Kriterien legt der Regierungsrat die Äufnung innerhalb von 150 bis 500 Mio. Franken fest?
 4. Welcher Mehrertrag gilt: 461 oder 462?
-5. Bestätigt die Verwaltung, dass die Fonds im Fremdkapital geführt werden und nur die Äufnung das Ergebnis belastet?
+5. Bestätigt die Verwaltung, dass nur die Äufnung das Ergebnis netto belastet? (Die Führung im Fremdkapital ist belegt, JB S. 384 und 387.)
 
 ## Methode und Quellen
 

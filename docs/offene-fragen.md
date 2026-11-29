@@ -13,9 +13,14 @@ Fortlaufende Liste. Die Nummern bleiben bestehen. Ansatzpunkte sind **keine Antw
 | Nr. | Frage | Herkunft | Status | Aufgenommen |
 |---|---|---|---|---|
 | 1 | Erfüllt das Basler Standortpaket die Vorgabe, dass Fördermittel allen Unternehmen offenstehen müssen, die beispielsweise die geförderte Tätigkeit ausüben (EFD S. 4/5)? [Details](#details-zu-frage-1) | Gespräch | offen, nicht geprüft | 29.11.2026 |
-| 2 | Bestätigt die Verwaltung, dass die Fonds im Fremdkapital geführt werden und nur die Äufnung das Gesamtergebnis netto belastet? Wie ist «saldoneutral kompensiert» (FKom S. 13) zu verstehen? | [Budgetanalyse](budget-2027/analyse-allgemeiner-teil.md), [OECD-Befund](budget-2027/oecd-mehreinnahmen-standortfonds.md) | teilweise belegt (BB S. 242, 296; RS S. 32/64 als Annahme), unbestätigt | 29.11.2026 |
-| 3 | Wie hoch sind die Förderbeiträge und die Fondsbestände in den Planjahren? | [Budgetanalyse](budget-2027/analyse-allgemeiner-teil.md) | offen; Ansatzpunkt: Verschiedene Erträge des WSU 2028–2030 je 506.1, darin auch die Refinanzierung, nicht einzeln ausgewiesen (BB S. 236) | 29.11.2026 |
+| 2 | Bestätigt die Verwaltung, dass nur die Äufnung der Standortpaket-Fonds das Gesamtergebnis netto belastet? Wie ist «saldoneutral kompensiert» (FKom S. 13) zu verstehen? | [Budgetanalyse](budget-2027/analyse-allgemeiner-teil.md), [OECD-Befund](budget-2027/oecd-mehreinnahmen-standortfonds.md) | teilweise belegt (BB S. 242, 296; RS S. 32/64 als Annahme). Fremdkapital belegt (JB S. 384, 387); Netto-Wirkung unbestätigt | 29.11.2026 |
+| 3 | Wie hoch sind die Förderbeiträge und die Fondsbestände in den Planjahren? | [Budgetanalyse](budget-2027/analyse-allgemeiner-teil.md) | offen; Bestände Ende 2025 bekannt (JB S. 387), Planjahre nicht. Ansatzpunkt: Verschiedene Erträge des WSU 2028–2030 je 506.1, darin auch die Refinanzierung, nicht einzeln ausgewiesen (BB S. 236) | 29.11.2026 |
 | 4 | Nach welchen Kriterien legt der Regierungsrat die Äufnung innerhalb von 150–500 Mio. Fr. fest, und warum plant er trotz angekündigter Defizite in jedem Planjahr den Höchstbetrag ein (BB S. 32)? | [Budgetanalyse](budget-2027/analyse-allgemeiner-teil.md), [OECD-Befund](budget-2027/oecd-mehreinnahmen-standortfonds.md) | offen | 29.11.2026 |
+| 41 | Wie viel wurde 2025 aus dem Fonds für Gesellschaft und Umwelt entnommen, und wie hoch war der Bestand Ende 2025 (FKom S. 55: 6.25 und 53.25; JB S. 387: keine Auszahlungen, Bestand 60.0, Zusicherungen 6.3)? | [Fondsverzeichnis](grundlagen/fonds.md) | offen (Widerspruch in den Quellen) | 29.11.2026 |
+| 42 | Ist die zweite Tranche von 12.3 Mio. Fr. für den Standortförderungsfonds 2027 vorgesehen, und liegt der verlangte Zwischenbericht an die WAK vor (IF-GRB S. 1/2)? Im BB dazu nichts gefunden. | [Fondsverzeichnis](grundlagen/fonds.md) | offen | 29.11.2026 |
+| 43 | Wie gross ist der Rahmen der Innovationsförderung: 67.3 Mio. Fr. (IF-RS S. 38/65; FKom S. 54: bis 2030/31) oder maximal 67.5 Mio. Fr. für 2024–2031 (RS S. 17/64)? | [Fondsverzeichnis](grundlagen/fonds.md) | offen (verschiedene Angaben) | 29.11.2026 |
+| 44 | Warum sind die zwei Standortpaket-Fonds im Fremdkapital, obwohl der Regierungsrat über Äufnung und Entnahmen entscheidet (§ 5k Abs. 3 und 4)? Auf welcher Verpflichtung gegenüber Dritten beruht die Zuordnung (SG 610.100, § 42 Abs. 3), und was bewirkt sie für Eigenkapital und Schuldenkennzahlen? | [Fondsverzeichnis](grundlagen/fonds.md) | offen | 29.11.2026 |
+| 45 | Welche Fondsbestände und Entnahmen sind für 2026 und 2027 geplant (alle Fonds)? Im BB und in den Anhängen zum Budget wurde keine Bestandesplanung gefunden. | [Fondsverzeichnis](grundlagen/fonds.md) | offen | 29.11.2026 |
 
 ## B. OECD-Mindestbesteuerung und Steuern
 
@@ -94,12 +99,14 @@ Fortlaufende Liste. Die Nummern bleiben bestehen. Ansatzpunkte sind **keine Antw
 | Laut Ratschlag können alle antragsberechtigten Unternehmen profitieren, nicht nur jene, die wegen der Ergänzungssteuer einen Standortnachteil haben. | RS S. 44/64 |
 | Gemäss Abstimmungserläuterungen können alle Unternehmen in Basel-Stadt auf der Grundlage klarer Kriterien Beiträge beantragen. | AE S. 16 |
 | 2025 entfielen 91.1 % des Fördervolumens auf Unternehmen mit mehr als 250 Mitarbeitenden. | FKom S. 55 |
+| **Einschränkung im Bereich Innovation:** Gesuchsberechtigt sind juristische Personen, deren förderberechtigte F+E-Aufwendungen im Durchschnitt der letzten drei abgeschlossenen Geschäftsjahre mindestens 5 % der Gesamtaufwendungen betragen haben. Bei hauptsächlich in genannten F+E-Wirtschaftszweigen tätigen Unternehmen (u. a. Chemie, Pharma, Maschinen, IKT-Dienstleistungen) kann auf den Nachweis verzichtet werden. | Verordnung, SG 910.210, § 7, Stand 01.04.2026 |
+| Übersteigen die Förderbeiträge die Mittel des Fonds für Innovation, werden sie proportional gekürzt. | SG 910.210, § 37 Abs. 2 |
 
 **Einordnung (eigene):** Der Anteil grosser Unternehmen am Fördervolumen sagt für sich allein nichts darüber aus, ob die Mittel rechtlich und praktisch allen offenstehen.
 
 **Noch zu prüfen:**
 
-- Welche Regeln enthält die Verordnung zum Standortförderungsgesetz, insbesondere zu Gesuchsberechtigung und Beschränkungen?
-- Hat der Regierungsrat den Kreis der Berechtigten eingeschränkt (§ 5d Abs. 3)?
+- Wie ist die F+E-Schwelle mit Branchenliste (SG 910.210, § 7) im Licht der Vorgabe zu beurteilen? Seit wann gilt die heutige Fassung, und was galt vorher?
+- Welche weiteren Bestimmungen der Verordnung beschränken den Zugang, etwa im Bereich Umwelt?
 - Welche massgebenden Vorgaben (OECD, Bund) gelten heute?
 - Liegt eine amtliche oder externe Beurteilung der Vereinbarkeit vor?

@@ -6,7 +6,7 @@ title: OECD-Mindestbesteuerung und Ergänzungssteuer
 
 Erklärseite zum Zusammenhang zwischen OECD-Regeln, Ergänzungssteuer und dem Budget 2027 des Kantons Basel-Stadt. Stand: 29.11.2026.
 
-**Kürzel:** **EFD** = Q&A des Eidgenössischen Finanzdepartements (April 2023), **ESTV** = Webseite der Eidgenössischen Steuerverwaltung, **BB** = Budgetbericht 2027, **RS** = Ratschlag zum Basler Standortpaket, **WAK** = Bericht der Wirtschafts- und Abgabekommission dazu, **GRB** = Grossratsbeschluss vom 05.02.2025, **AE** = Abstimmungserläuterungen vom 18.05.2025, **SG** = Steuergesetz. Links und Details im [Kürzelverzeichnis](../kuerzel.md).
+**Kürzel:** **EFD** = Q&A des Eidgenössischen Finanzdepartements (April 2023), **ESTV** = Webseite der Eidgenössischen Steuerverwaltung, **BB** = Budgetbericht 2027, **RS** = Ratschlag zum Basler Standortpaket, **WAK** = Bericht der Wirtschafts- und Abgabekommission dazu, **GRB** = Grossratsbeschluss vom 05.02.2025, **AE** = Abstimmungserläuterungen vom 18.05.2025, **SG** = Gesetzessammlung (SG 640.100 = Steuergesetz). Links und Details im [Kürzelverzeichnis](../kuerzel.md).
 
 > **Zum Alter der Quelle EFD:** Das Q&A stammt von April 2023, also von **vor** der Volksabstimmung. Angaben zum damals geplanten Vorgehen geben diesen Stand wieder.
 
@@ -105,7 +105,7 @@ Basel-Stadt hat mit dem Grossratsbeschluss vom 05.02.2025 den zweiten Weg gewäh
 | Patentbox | Ermässigung höchstens 5 % (bisher 40 %) | GRB S. 2/6; WAK S. 3/44 |
 | Ein- und Austritt Patentbox | neue Regeln zum früheren Forschungs- und Entwicklungsaufwand | GRB S. 1/6 |
 
-Die Änderungen sind seit dem 01.01.2026 in Kraft (SG, Änderungstabelle). Die zweite Tarifstufe knüpft an die Gewinnhöhe an und kann auch Unternehmen treffen, die nicht unter die Mindeststeuer fallen (RS S. 44/64).
+Die Änderungen sind seit dem 01.01.2026 in Kraft (SG 640.100, Änderungstabelle). Die zweite Tarifstufe knüpft an die Gewinnhöhe an und kann auch Unternehmen treffen, die nicht unter die Mindeststeuer fallen (RS S. 44/64).
 
 **Begründung:** Die WAK nennt mehr Rechts- und Planungssicherheit, auch wegen des Risikos einer Doppelbesteuerung, sowie einen Kompromiss zur Verteilung der erwarteten Einnahmen. Ein Teil der Kommission hatte anfangs keine kantonalen Anpassungen für nötig gehalten (WAK S. 10/44). Der Ratschlag nennt zudem, dass der Bundesanteil von 25 % bei kantonalen Massnahmen beim Kanton bleibt (RS S. 51/64). Er schätzte 2024 die zusätzlichen Mittel gegenüber einer reinen Ergänzungssteuer auf rund 55 Mio. Fr. pro Jahr (eigene Addition: 20 + 35; RS S. 51/64).
 
@@ -146,5 +146,5 @@ Die Änderungen sind seit dem 01.01.2026 in Kraft (SG, Änderungstabelle). Die z
 
 - **EFD:** vollständig gelesen (`sources/`). Seitenangaben gemäss Aufdruck «n/5».
 - **ESTV:** [Webseite «Ergänzungssteuer»](https://www.estv.admin.ch/de/ergaenzungssteuer), abgerufen am 29.11.2026. Ein Stand des Inhalts ist dort nicht ersichtlich.
-- **BB, RS, WAK, GRB, AE, SG:** nur die einschlägigen Stellen gelesen. Fundorte im [Kürzelverzeichnis](../kuerzel.md).
+- **BB, RS, WAK, GRB, AE, SG 640.100:** nur die einschlägigen Stellen gelesen. Fundorte im [Kürzelverzeichnis](../kuerzel.md).
 - Das Rechenbeispiel ist erfunden und dient nur der Erklärung.
