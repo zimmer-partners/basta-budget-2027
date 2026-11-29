@@ -49,11 +49,13 @@
 ## Zitieren und prüfen
 - Jede Zahl mit Fundstelle angeben, z. B. «Budgetbericht, S. 13».
 - Seitenangaben bei allen Dokumenten immer nach den **im Dokument gedruckten Seitenzahlen**, nie nach der Zählung des PDF-Viewers.
+- Bei jeder Seitenangabe direkt angeben, auf welches Dokument sie sich bezieht, im Chat wie in Dokumenten, auch in Tabellen und bei Wiederholungen. Kürzel sind zulässig, wenn sie erklärt sind (z. B. «BB S. 13»).
 - Nur zum Auffinden im Budgetbericht: PDF-Seite = gedruckte Seite + 2 (stichprobenweise geprüft).
 - Einheit und Bezugsgrösse nennen (Fr. / Mio. Fr.; Budget, Rechnung oder Finanzplan; Jahr).
 - Tabellen mit `pdftotext -layout` auslesen. Bei unklarem Layout die Seite visuell prüfen.
 
 ## Dokumente und Git
+- Korrekturen an bestehenden Dokumenten immer gleich einpflegen, ohne Rückfrage.
 - Zusammenfassungen und andere Dokumente stets in Markdown erstellen und unter `docs/` (im Projektwurzelverzeichnis) ablegen.
 - Falls sinnvoll, Unterverzeichnisse für thematische Cluster anlegen.
 - Auch dort gelten die Regeln zu Quellen, Zitaten und Nicht-Spekulieren.
