@@ -148,7 +148,7 @@ Summe der Einzelpositionen nachgerechnet: –112.7 (Rundung; ausgewiesen –112.
 
 **Einordnung Gewinnsteuern (eigene Berechnung):**
 
-- Steuererhöhung minus Rückgang Ergänzungssteuer: 461 – 374.3 = **+86.7** (mit 462 gemäss BB S. 298/315 und FKom S. 12: +87.7).
+- **Revision und Ergänzungssteuer nicht saldieren:** Der Mehrertrag aus der Steuergesetzrevision (461 bzw. 462; BB S. 20, 298, 315) und der Rückgang der Ergänzungssteuer um 374.3 gegenüber B26 (BB S. 20) ergeben **nicht** den Betrag, den der Kanton dank der Revision mehr erhält als mit der Ergänzungssteuer allein. Der Rückgang ist eine Veränderung gegenüber dem Budget 2026. Für den Vergleich mit einer reinen Ergänzungssteuer liegt in den gelesenen Stellen nur eine Schätzung von 2024 vor: rund 55 pro Jahr (Ratschlag 24.0790.01, S. 51/64; eigene Addition: 20 + 35). Eine frühere Fassung dieser Analyse hatte die Differenz von 86.7 falsch gedeutet.
 - Direkte Steuern juristische Personen plus Anteil Ergänzungssteuer (BB S. 32): B26 777.5 + 400.0 = 1’177.5; B27 1’437.9 + 25.7 = 1’463.6; Differenz **+286.1**, davon 100 Einmaleffekt (S. 20).
 - Anteil direkte Steuern juristische Personen am nicht zweckgebundenen Fiskalertrag (BB S. 32): R2025 28.3 %, B26 24.2 %, B27 37.6 % (884.2/3’127.5; 777.5/3’217.9; 1’437.9/3’829.0). Der Anstieg 2027 ist teilweise eine Verschiebung aus der Ergänzungssteuer, die als Transferertrag verbucht wird.
 - Worin der Einmaleffekt von 100 Mio. Fr. besteht: Dazu steht nichts in S. 1–37 (auch nicht in BB S. 298 und 315, ausserhalb S. 1–37 nachgeschlagen).
@@ -180,6 +180,7 @@ Das Budget 2027 enthält drei Buchungen in ähnlicher Höhe. Die Stellen auf S. 
 
 - Eigene Folgerung aus diesen Tabellen: Förderbeiträge und Refinanzierung heben sich weitgehend auf. Der Äufnung steht bei der Finanzverwaltung Allgemein kein entsprechender Ertrag gegenüber (Verschiedene Erträge dort total 1.1; BB S. 296). Netto belastet damit **eine** Buchung in Höhe der Äufnung das Gesamtergebnis. Dazu passt BB S. 15: Aufwand und Ertrag steigen fondsbedingt «saldoneutral», die Äufnung wird «erfolgswirksam» verbucht.
 - **Abweichende Formulierung:** FKom S. 13 schreibt, die Äufnung werde durch höhere Verschiedene Erträge «saldoneutral kompensiert». BB S. 316 bezeichnet den Ertrag als Refinanzierung der Förderbeiträge und als Buchung, «um den Fonds auszugleichen». FKom S. 16 schreibt, die Buchungen erhöhten den Betriebsaufwand erheblich, «ohne dass daraus im gleichen Umfang eine zusätzliche Belastung des Gesamtergebnisses entsteht». Eine Bestätigung der obigen Folgerung durch die Verwaltung liegt nicht vor (Frage 1).
+- **Stützung durch den Ratschlag von 2024:** Es sei davon auszugehen, dass der Fonds im Fremdkapital zu führen ist; dann belaste die Äufnung die Erfolgsrechnung, die Verwendung der Mittel nicht (Ratschlag 24.0790.01, S. 32/64). Vorbehalt: Das ist als Annahme formuliert und betraf noch einen einzigen Fonds. Siehe [OECD-Mehreinnahmen und Standortförderungsfonds](oecd-mehreinnahmen-standortfonds.md).
 
 ## 6. Investitionen (BB S. 14, 22, 28, 34)
 
@@ -285,7 +286,7 @@ Eigene Einschätzung. Die Fakten stehen mit Belegstelle in den Abschnitten 3–1
 
 ### 11.2 «+682 Mio. Gewinnsteuern» ist nicht der Nettomehrertrag
 
-- **Befund:** Netto steigen Gewinnsteuern und Ergänzungssteuer zusammen um rund 286 Mio. Fr., davon 100 Mio. Fr. Einmaleffekt (Abschnitt 5.2). Die Steuererhöhung allein bringt gegenüber der Ergänzungssteuer netto +86.7 bzw. +87.7.
+- **Befund:** Gegenüber B26 steigen Gewinnsteuern bzw. direkte Steuern juristischer Personen und Ergänzungssteuer zusammen um rund 286 Mio. Fr., darin ein Einmaleffekt von 100 Mio. Fr. (Abschnitt 5.2). Das ist eine Veränderung gegenüber dem Vorjahresbudget, nicht der Mehrertrag aus der OECD-Mindeststeuer.
 - **Frage:** Wie hoch ist der wiederkehrende Mehrertrag aus der OECD-Umsetzung im Vergleich zum Regime mit Ergänzungssteuer, und wie verhält er sich zu den Fördermitteln des Standortpakets an Unternehmen?
 - **Gegenargument:** Auch die Ergänzungssteuer ist OECD-bedingt. Der Vergleich mit B26 ist nicht derselbe wie ein Vergleich mit einer Situation ohne OECD-Mindeststeuer. Einen direkten Zusammenhang zwischen Steuererhöhung und Standortpaket stellt der BB in S. 1–37 nicht her; die FKom tut es (S. 55).
 - **Belastbarkeit:** hoch für die Rechnung, mittel für die Deutung.
@@ -329,7 +330,7 @@ Nur belegte Bezüge. Die Seitenzahlen beziehen sich auf die Plattform (ENTWURF).
 
 | Plattform (ENTWURF) | Bezug im BB S. 1–37 / FKom |
 |---|---|
-| «Für die Verwendung der OECD-Steuereinnahmen zur grösseren Umverteilung des Reichtums ...» (S. 13) | Gewinnsteuererhöhung wegen OECD (BB S. 12, 20); netto +86.7 gegenüber Ergänzungssteuer (eigene Berechnung); Standortpaket 500 (BB S. 12) |
+| «Für die Verwendung der OECD-Steuereinnahmen zur grösseren Umverteilung des Reichtums ...» (S. 13) | Gewinnsteuererhöhung wegen OECD (BB S. 12, 20); Gewinnsteuern und Ergänzungssteuer zusammen rund +286 gegenüber B26, davon 100 Einmaleffekt (BB S. 20, 32; eigene Berechnung); Standortpaket 500 (BB S. 12) |
 | Kritik an der «grossmehrheitlich auf die Life Sciences fokussierte[n] Standortpolitik» (S. 19) | 80 % der Fondsmittel für Innovation; 91.1 % an Unternehmen mit mehr als 250 Mitarbeitenden (FKom S. 54–55) |
 | Steuerüberschuss an alle Einwohner:innen rückverteilen (S. 5) | Überschuss 43.2; Defizite ab 2028 (BB S. 11, 32); siehe 11.7 |
 | Überschüsse des Staatshaushalts «mit Priorität» für Strombedarf und Klimagerechtigkeitsinitiative (S. 17) | Priorität Klimaschutz ohne Betrag (BB S. 13); FKom S. 23–24 |
@@ -340,7 +341,7 @@ Nur belegte Bezüge. Die Seitenzahlen beziehen sich auf die Plattform (ENTWURF).
 
 ## 13. Offene Fragen
 
-1. Trifft zu, dass die Äufnung der Standortpaket-Fonds (500 Mio. Fr.) das Gesamtergebnis 2027 netto belastet (Abschnitt 5.4)? Wie ist «saldoneutral kompensiert» (FKom S. 13) zu verstehen? Wie hoch sind die Förderbeiträge und die Fondsbestände in den Planjahren?
+1. Trifft zu, dass die Äufnung der Standortpaket-Fonds (500 Mio. Fr.) das Gesamtergebnis 2027 netto belastet (Abschnitt 5.4)? Wie ist «saldoneutral kompensiert» (FKom S. 13) zu verstehen? Wie hoch sind die Förderbeiträge und die Fondsbestände in den Planjahren? (Der Ratschlag 24.0790.01, S. 32/64, stützt die Netto-Belastung unter Vorbehalt, siehe Abschnitt 5.4.)
 2. Nach welchen Kriterien legt der Regierungsrat die Äufnung innerhalb von 150–500 Mio. Fr. fest, und warum im Finanzplan jedes Jahr 500?
 3. Was ist der Einmaleffekt von 100 Mio. Fr. bei den Gewinnsteuern?
 4. Wie hoch ist der wiederkehrende Nettomehrertrag aus der OECD-Umsetzung, und wie hängt er mit dem Standortpaket zusammen?
@@ -381,4 +382,5 @@ Aus dem allgemeinen Teil drängen sich folgende Kapitel auf (Seiten gemäss Inha
 - **FKom:** `archive/Bericht_Finanzkommission_Budget_2027.pdf` (identisch mit `archive/Bericht FKom zum Budget 2027.pdf`, per `cmp` geprüft). Gelesen: S. 1–24, 51–55, 62–69; zitiert nach «Seite n/72».
 - **Medienmitteilung** des Regierungsrats vom 10.09.2026 (`archive/`): gelesen. Wortgleich mit BB S. 12–14 und S. 23; keine abweichenden Zahlen.
 - **Plattform:** zitierte Stellen am PDF geprüft (S. 5, 7, 8, 13, 17, 19, 21).
+- **Nachträglich ergänzt:** Ratschlag 24.0790.01, S. 32/64 und 51/64 (abgerufen über bs-docs).
 - Eigene Berechnungen sind als solche gekennzeichnet und nachgerechnet. Keine weiteren Quellen verwendet.

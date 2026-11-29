@@ -19,6 +19,9 @@ Jede Seitenangabe trägt das Kürzel ihres Dokuments.
 | **WAK** | Bericht der Wirtschafts- und Abgabekommission dazu, [24.0790.02](https://bs-docs.oio.ch/pdf/24.0790.02) | «Seite n/44» |
 | **AE** | [Abstimmungserläuterungen vom 18.05.2025](https://media.bs.ch/original_file/e230fa101c957c454ee7bb3414d9262f60e61047/w-a-2025-05-18-abstimmungserlaeuterungen.pdf) | gedruckte Seitenzahl |
 | **FKom** | Bericht der Finanzkommission zum Budget 2027, [26.5533.01](https://bs-docs.oio.ch/pdf/26.5533.01) | «Seite n/72» |
+| **GRB** | [Grossratsbeschluss Nr. 25/06/22G vom 05.02.2025](https://grosserrat.bs.ch/dokumente/100409/000000409329.pdf) | «Seite n/6» |
+
+Ohne Seitenzahl zitiert: [Steuergesetz, SG 640.100](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/640.100) (amtliche Gesetzessammlung).
 
 > Der Budgetbericht ist der Bericht des Regierungsrats an den Grossen Rat. Der darin enthaltene Grossratsbeschluss ist ein **Entwurf**.
 
@@ -27,6 +30,22 @@ Jede Seitenangabe trägt das Kürzel ihres Dokuments.
 - **Die Aufteilung lässt sich nicht bestimmen.** Die Fondsäufnung ist nicht an die OECD-Einnahmen gebunden. Im Budgetbericht wurde weder ein Gesamtbetrag der OECD-Mehreinnahmen noch ein im übrigen Budget verbleibender Rest gefunden (Textsuche, siehe Methode).
 - **Möglich ist nur eine rechnerische Gegenüberstellung:** Im Budget 2027 stehen den erkennbaren Beträgen von 486.7 eine Fondsäufnung von 500.0 gegenüber (eigene Berechnung).
 - **Das heisst nicht,** dass alle OECD-Einnahmen in die Fonds fliessen und nichts übrig bleibt. Die erkennbaren Beträge sind nicht mit «den OECD-Mehreinnahmen» gleichzusetzen.
+
+## Welche Steuergesetzrevision ist gemeint?
+
+Der Budgetbericht spricht von der «Steuererhöhung aus der Teilrevision des Gesetzes über die direkten Steuern (StG)» (BB S. 20) und beschreibt deren Inhalt dort nicht. **Eigene Folgerung:** Gemeint ist der Beschluss zum Standortpaket (GRB). Dafür sprechen der Bezug auf die OECD-Mindestbesteuerung (BB S. 12) und die Änderungstabelle des Steuergesetzes, deren jüngste Einträge beim Abruf am 29.11.2026 die Änderungen aus diesem Beschluss waren. Sie sind seit dem 01.01.2026 in Kraft (SG 640.100).
+
+**Die Revision ist mehr als eine Satzerhöhung:**
+
+| Änderung | Inhalt | Dauer | Fundstelle |
+|---|---|---|---|
+| Zweite Tarifstufe (§ 242c) | 6.5 % auf die ersten 50 Mio. Fr. des steuerbaren Reingewinns, 8.5 % auf den Anteil darüber | Steuerperiode des Inkrafttretens und 9 weitere (eigene Folgerung: 2026 bis 2035) | GRB S. 2/6 |
+| Patentbox (§ 70a) | Ermässigung höchstens 5 % des massgebenden Gewinns; bisher 40 % | in § 70a nicht befristet | GRB S. 2/6; WAK S. 3/44 |
+| Eintritt in die Patentbox und Austritt (§ 69b) | neue Regeln zum früheren Forschungs- und Entwicklungsaufwand | in § 69b keine Befristung geändert oder ergänzt | GRB S. 1/6 |
+
+- **Keine Pflicht zur kantonalen Erhöhung:** Ohne sie stellt die Ergänzungssteuer die Mindestbesteuerung sicher (WAK S. 10/44, Haltung eines Teils der Kommission zu Beginn). Die WAK begründet ihre Zustimmung mit Rechts- und Planungssicherheit, auch wegen des Risikos einer Doppelbesteuerung, und mit einem Kompromiss zur Verteilung der erwarteten Einnahmen (WAK S. 10/44).
+- **Nicht derselbe Kreis:** Die Mindeststeuer betrifft Unternehmen mit mehr als 750 Mio. Euro Umsatz (AE S. 16). Die zweite Tarifstufe knüpft an einen Gewinn über 50 Mio. Fr. an und kann auch Unternehmen treffen, die nicht unter die Mindeststeuer fallen (RS S. 44/64).
+- **Aufteilung 2027:** Wie sich 461 bzw. 462 auf die Massnahmen verteilen, wurde in den durchsuchten und gelesenen Stellen nicht gefunden. Die Schätzung von 2024 steht in Abschnitt 4.
 
 ## 1. Keine rechtliche Kopplung
 
@@ -111,6 +130,8 @@ Der Ratschlag schreibt, es sei davon auszugehen, dass der Fonds im Fremdkapital 
 5. Bestätigt die Verwaltung, dass die Fonds im Fremdkapital geführt werden und nur die Äufnung das Ergebnis belastet?
 
 ## Methode und Quellen
+
+- **Grossratsbeschluss** vom 05.02.2025 von grosserrat.bs.ch (Link aus der Dokumentliste von bs-docs); GRB S. 2/6 am Seitenbild geprüft. **Steuergesetz** aus der amtlichen Gesetzessammlung, abgerufen am 29.11.2026. Die zusätzlich zitierten Stellen WAK S. 10/44 am Textauszug geprüft.
 
 - **Budgetbericht Kanton Basel-Stadt 2027** (`sources/`): Textsuche im ganzen Bericht nach «OECD», «Ergänzungssteuer», «Mindestbesteuerung», «Mindeststeuer», «Gewinnsteuerreform» und «Gewinnsteuersatz»; dazu die oben genannten Seiten gelesen. Der Bericht wurde für diese Frage nicht vollständig gelesen. Zitiert nach gedruckter Seitenzahl.
 - **Bericht der Finanzkommission** zum Budget 2027, 26.5533.01 (`archive/`).
