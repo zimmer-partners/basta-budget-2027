@@ -25,9 +25,14 @@
   - `sources/Q&A zur Umsetzung der OECD, G20-Mindestbesteuerung in der Schweiz 2023-04-efd.pdf`: Q&A des Eidgenössischen Finanzdepartements, April 2023.
   - `archive/`: Bericht der Finanzkommission zum Budget 2027 vom 19.11.2026 (zwei identische Dateien) und Medienmitteilung des Regierungsrats vom 10.09.2026.
   - Offizielle Quellen des Kantons Basel-Stadt, grosserrat.bs.ch, admin.ch.
+  - https://www.gesetzessammlung.bs.ch/: offizielle Gesetzessammlung. Zitieren mit SG-Nummer und Paragraf, z. B. «SG 910.200, § 5k»; bei Bedarf Stand der Fassung angeben.
   - Wikipedia, auch für Zahlen. Dabei die angegebenen Primärquellen recherchieren, prüfen und mitnennen. Ist eine Zahl dort nicht belegt, offen sagen.
 - Bei anderen Quellen und in Zweifelsfällen zuerst fragen.
 - Widersprechen sich Quellen, beide Werte nennen und auf den Widerspruch hinweisen.
+
+## Fonds
+- Zur Abgrenzung gilt `docs/grundlagen/fonds.md`. Fonds immer mit vollem Namen nennen.
+- «Standortförderungsfonds» (§ 5 StaföG) nie für die zwei Fonds nach § 5k verwenden. «Innovationsförderung» (Programme im Standortförderungsfonds) nicht mit dem «Fonds für Innovation» verwechseln.
 
 ## Dokumente des Grossen Rats
 - Zugriff über https://bs-docs.oio.ch/, die Plattform der Person, die dieses Projekt führt.
