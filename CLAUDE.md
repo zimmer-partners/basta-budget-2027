@@ -69,6 +69,9 @@
 - Das Repository ist öffentlich, `docs/` erscheint auf GitHub Pages. Sofortiges Pushen ist in Ordnung, da bisher keine schützenswerten Daten vorliegen.
 - Kommen schützenswerte Daten hinzu: vor Commit und Push melden und das Vorgehen gemeinsam besprechen.
 
+## Offene Fragen
+- Offene, interessante Fragen in `docs/offene-fragen.md` führen: fortlaufend nummeriert, mit Status und Aufnahmedatum. Ansatzpunkte klar von Antworten trennen.
+
 ## Session-Notizen
 - Bittet die Person, «Clear» vorzubereiten, eine Session-Notiz in Markdown unter `sessions/` (im Projektwurzelverzeichnis) anlegen.
 - Dateiname: `JJJJ-MM-TT-HHMM-thema.md`.
