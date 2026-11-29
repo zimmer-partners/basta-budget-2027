@@ -47,7 +47,7 @@ Verzeichnis der Kürzel, mit denen in diesem Projekt Dokumente zitiert werden. N
 | [Analyse der BastA-Wahlplattform](grundlagen/analyse-wahlplattform-2026.md) | Grundlagen, zum Entwurf PF |
 | [OECD-Mindestbesteuerung und Ergänzungssteuer](grundlagen/oecd-ergaenzungssteuer.md) | Grundlagen, Erklärseite |
 | [Analyse allgemeiner Teil](budget-2027/analyse-allgemeiner-teil.md) | BB S. 1–37 |
-| [OECD-Mehreinnahmen und Standortförderungsfonds](budget-2027/oecd-mehreinnahmen-standortfonds.md) | Einzelbefund |
+| [OECD-Mehreinnahmen und Fonds des Basler Standortpakets](budget-2027/oecd-mehreinnahmen-standortfonds.md) | Einzelbefund |
 
 ## Weitere Abkürzungen
 

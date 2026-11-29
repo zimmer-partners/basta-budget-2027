@@ -15,4 +15,4 @@ Arbeitsdokumente zum Budget 2027.
 ## Budget 2027
 
 - [Analyse allgemeiner Teil (BB S. 1–37)](budget-2027/analyse-allgemeiner-teil.md)
-- [OECD-Mehreinnahmen und Standortförderungsfonds](budget-2027/oecd-mehreinnahmen-standortfonds.md)
+- [OECD-Mehreinnahmen und Fonds des Basler Standortpakets](budget-2027/oecd-mehreinnahmen-standortfonds.md)

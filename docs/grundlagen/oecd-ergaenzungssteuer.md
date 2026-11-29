@@ -122,8 +122,8 @@ Die Änderungen sind seit dem 01.01.2026 in Kraft (SG, Änderungstabelle). Die z
 
 ## 6. Zusammenhang mit dem Standortpaket
 
-- **Zwei verschiedene Buchungen:** Die Ergänzungssteuer ist ein Ertrag, die Äufnung der Standortförderungsfonds ein Aufwand (BB S. 32).
-- **Kein direkter Konnex:** Der Regierungsrat sah keinen direkten Zusammenhang zwischen den Mehreinnahmen und dem Betrag der Äufnung vor (RS S. 44/64). Die WAK verknüpfte die Obergrenze von 500 Mio. Fr. dennoch politisch mit möglichen Mehreinnahmen (WAK S. 19/44). Details: [OECD-Mehreinnahmen und Standortförderungsfonds](../budget-2027/oecd-mehreinnahmen-standortfonds.md).
+- **Zwei verschiedene Buchungen:** Die Ergänzungssteuer ist ein Ertrag, die Äufnung der zwei Fonds des Standortpakets ein Aufwand (BB S. 32). Sie sind nicht mit dem separaten «Standortförderungsfonds» zu verwechseln (GRB S. 3/6, 5/6).
+- **Kein direkter Konnex:** Der Regierungsrat sah keinen direkten Zusammenhang zwischen den Mehreinnahmen und dem Betrag der Äufnung vor (RS S. 44/64). Die WAK verknüpfte die Obergrenze von 500 Mio. Fr. dennoch politisch mit möglichen Mehreinnahmen (WAK S. 19/44). Details: [OECD-Mehreinnahmen und Fonds des Basler Standortpakets](../budget-2027/oecd-mehreinnahmen-standortfonds.md).
 - **Vorgaben laut EFD:** Kantonale Massnahmen müssen internationale Vorgaben einhalten und dürfen keine verbotenen staatlichen Beihilfen sein. «Direkte Kompensationen an die von der Mindestbesteuerung betroffenen Unternehmen wären gemäss diesen Vorgaben nicht möglich.» Allfällige Mittel müssen allen Unternehmen offenstehen, die beispielsweise die geförderte Tätigkeit ausüben (EFD S. 4/5). **Ob das Basler Standortpaket diese Vorgaben erfüllt, wurde hier nicht geprüft** ([offene Frage 1](../offene-fragen.md)).
 
 ## 7. Häufige Missverständnisse

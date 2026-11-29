@@ -1,10 +1,10 @@
 ---
-title: OECD-Mehreinnahmen und Standortförderungsfonds
+title: OECD-Mehreinnahmen und Fonds des Basler Standortpakets
 ---
 
-# OECD-Mehreinnahmen und Standortförderungsfonds
+# OECD-Mehreinnahmen und Fonds des Basler Standortpakets
 
-**Frage:** Wie viel der durch die OECD-Mindeststeuer verursachten Mehreinnahmen wird in die Standortförderungsfonds eingezahlt, und wie viel verbleibt im übrigen Budget?
+**Frage:** Wie viel der durch die OECD-Mindeststeuer verursachten Mehreinnahmen wird in die Fonds des Basler Standortpakets eingezahlt, und wie viel verbleibt im übrigen Budget?
 
 Stand: 29.11.2026. Beträge in Mio. Franken, wenn nicht anders vermerkt.
 
@@ -26,6 +26,8 @@ Jede Seitenangabe trägt das Kürzel ihres Dokuments. Vollständiges [Kürzelver
 Ohne Seitenzahl zitiert: [Steuergesetz, SG 640.100](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/640.100) (amtliche Gesetzessammlung).
 
 > Der Budgetbericht ist der Bericht des Regierungsrats an den Grossen Rat. Der darin enthaltene Grossratsbeschluss ist ein **Entwurf**.
+
+> **Begriffe:** Gemeint sind die zwei Fonds nach § 5k des Standortförderungsgesetzes: **Fonds für Innovation** und **Fonds für Gesellschaft und Umwelt** (GRB S. 5/6). Davon zu unterscheiden ist der **«Standortförderungsfonds»** nach § 5 zur Finanzierung von Programmen und Beiträgen nach § 4 (GRB S. 3/6). BB S. 243 nennt beide nebeneinander. Die FKom bezeichnet die zwei neuen Fonds ebenfalls als «Standortförderungsfonds» (FKom S. 16). Eine frühere Fassung dieser Seite hatte den Begriff für die neuen Fonds verwendet.
 
 ## Befund in Kürze
 
