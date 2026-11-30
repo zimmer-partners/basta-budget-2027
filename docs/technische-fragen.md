@@ -68,3 +68,10 @@ Die Nummern laufen über beide Listen gemeinsam und bleiben bestehen. Ansatzpunk
 | 38 | Was kostet der ÖV den Kanton heute? (Bezug: Gratis-ÖV (PF S. 15)) | [Plattform-Analyse](grundlagen/analyse-wahlplattform-2026.md) | offen; Ansatzpunkte in der [Plattform-Analyse](grundlagen/analyse-wahlplattform-2026.md), Abschnitt 5 | 29.11.2026 |
 | 39 | Welche Mittel budgetiert der Kanton für das Herzstück? (Bezug: Stopp Rheintunnel, Ablehnung Herzstück (PF S. 15)) | [Plattform-Analyse](grundlagen/analyse-wahlplattform-2026.md) | offen; Ansatzpunkte in der [Plattform-Analyse](grundlagen/analyse-wahlplattform-2026.md), Abschnitt 5 | 29.11.2026 |
 | 40 | Wie entwickeln sich die Mittel in diesen Bereichen? (Bezug: Asyl, Sucht, Polizei (PF S. 21–25)) | [Plattform-Analyse](grundlagen/analyse-wahlplattform-2026.md) | offen; Ansatzpunkte in der [Plattform-Analyse](grundlagen/analyse-wahlplattform-2026.md), Abschnitt 5 | 29.11.2026 |
+
+## Bodenerwerb
+
+| Nr. | Frage | Herkunft | Status | Aufgenommen |
+|---|---|---|---|---|
+| 51 | Kaufpreis, Renditeannahme und Verbuchungsjahr der Areale «im Surinam» und «Horburg»? Zählt das Finanzvermögen der Einwohnergemeinde in die Nettoschuld des Kantons? Welche Bestimmung meint der Verweis auf «§ 52a des Finanzhaushaltgesetzes» (25.5089.02, S. 5/6)? | [Bodenerwerb](grundlagen/bodenerwerb.md) | offen | 30.11.2026 |
+| 52 | Ist die Nettoschuldenquote in Promille oder Prozent angegeben, und welches Vorzeichen gilt für die Nettoschulden (BB S. 30 und 32)? | [Bodenerwerb](grundlagen/bodenerwerb.md) | offen; das Finanzhaushaltgesetz, § 4, nennt Promille | 30.11.2026 |

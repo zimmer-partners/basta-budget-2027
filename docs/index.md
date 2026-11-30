@@ -15,6 +15,7 @@ Arbeitsdokumente zum Budget 2027.
 - [Förderbeiträge des Basler Standortpakets: Zugang, Berechnung, Verwendung](grundlagen/standortpaket-foerderbeitraege.md)
 - [Analyse der BastA-Wahlplattform (Entwurf)](grundlagen/analyse-wahlplattform-2026.md)
 - [OECD-Mindestbesteuerung und Ergänzungssteuer (Erklärseite)](grundlagen/oecd-ergaenzungssteuer.md)
+- [Bodenerwerb durch den Kanton Basel-Stadt](grundlagen/bodenerwerb.md)
 
 ## Budget 2027
 

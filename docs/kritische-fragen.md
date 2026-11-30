@@ -21,6 +21,7 @@ Stand 30.11.2026. Verdichtung der [politischen](politische-fragen.md) und [techn
 - **Verwendung (47):** Gibt es Vorgaben oder Daten zur Verwendung durch die Empfänger, besonders zu Gewinnausschüttungen?
 - **Liegenschaftsrendite (48):** Wie hoch soll die «angemessene Rendite» im Finanzvermögen sein (BB S. 301), und wie wird sie gegenüber preisgünstigem Wohnraum gewichtet? Eine bezifferte Vorgabe wurde nicht gefunden.
 - **Standortpaket und Wohnen (49):** Tiefere Äufnung des Fonds für Innovation und des Fonds für Gesellschaft und Umwelt zugunsten günstigerer Mieten im Finanzvermögen? Keine gesetzliche Verknüpfung gefunden; der Zusammenhang läuft über das Gesamtergebnis.
+- **Bodenerwerb (50):** Wie viel, mit welchem Instrument, zu welchen Abgabebedingungen? [Befunde](grundlagen/bodenerwerb.md).
 - **Spardruck (18):** Rechtfertigen die geplanten Defizite Spardruck?
 - **Verteilung (29, 30):** Wofür werden die Mehrerträge aus der Gewinnsteuer eingesetzt? Was gilt als «Überschuss» im Sinne der Plattform?
 - **Genügt das? (35, 37):** Stipendien; Massnahmen für den Absenkpfad.
@@ -44,6 +45,10 @@ Stand 30.11.2026. Verdichtung der [politischen](politische-fragen.md) und [techn
 
 - **Annahmen (12–16):** Widersprüchliche Werte zum Wachstum und zum Rückgang der Einkommenssteuern; Folgen tieferen Wachstums; Zinssätze; Wegfall der Bundes-Globalpauschalen.
 - **Entlastungsziel (17):** Gibt es ein beziffertes Ziel der GAP, und steht es im Finanzplan?
+
+### Bodenerwerb und Kennzahlen (51, 52)
+
+- Preis und Verbuchung der Arealkäufe 2026; Abgrenzung der Nettoschuld; Einheit und Vorzeichen auf BB S. 30 und 32.
 
 ### Soziales und Klima (19–21)
 

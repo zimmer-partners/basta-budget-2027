@@ -53,6 +53,7 @@ Die Nummern laufen über beide Listen gemeinsam und bleiben bestehen. Ansatzpunk
 |---|---|---|---|---|
 | 48 | **Liegenschaftsrendite:** Wie hoch soll die «angemessene Rendite» der Liegenschaften im Finanzvermögen sein, wer legt das fest, und wie wird sie gegenüber dem Ziel von preisgünstigem Wohnraum gewichtet? [Details](#details-zu-frage-48) | Gespräch, BB S. 301 | offen; keine bezifferte Vorgabe gefunden | 30.11.2026 |
 | 49 | **Standortpaket und Wohnen:** Soll der Kanton den Fonds für Innovation und den Fonds für Gesellschaft und Umwelt tiefer äufnen, um bei den Liegenschaften im Finanzvermögen auf Ertrag zu verzichten und Wohnraum günstiger anzubieten? [Ansatzpunkte](#ansatzpunkte-zu-frage-49) | Gespräch, BB S. 302 | offen | 30.11.2026 |
+| 50 | **Bodenerwerb:** In welchem Umfang soll der Kanton Boden erwerben, mit welchem Instrument (Käufe in Kompetenz des Regierungsrats, Rahmenausgabenbewilligung, Vorkaufsrecht), und zu welchen Bedingungen soll er ihn abgeben? | Gespräch, [Bodenerwerb](grundlagen/bodenerwerb.md) | offen; Anzug 25.5089 steht bis 21.10.2028 | 30.11.2026 |
 
 ## Details zu Frage 1
 

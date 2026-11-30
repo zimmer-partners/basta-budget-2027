@@ -111,6 +111,7 @@ Schweizerisches Rechnungslegungsgremium für den öffentlichen Sektor (SRS-CSPCP
 | [Förderbeiträge des Basler Standortpakets](grundlagen/standortpaket-foerderbeitraege.md) | Grundlagen: Zugang, Berechnung, Verwendung |
 | [Analyse der BastA-Wahlplattform](grundlagen/analyse-wahlplattform-2026.md) | Grundlagen, zum Entwurf PF |
 | [OECD-Mindestbesteuerung und Ergänzungssteuer](grundlagen/oecd-ergaenzungssteuer.md) | Grundlagen, Erklärseite |
+| [Bodenerwerb durch den Kanton](grundlagen/bodenerwerb.md) | Grundlagen: Recht, Finanzen, Praxis, politischer Stand |
 | [Analyse allgemeiner Teil](budget-2027/analyse-allgemeiner-teil.md) | BB S. 1–37 |
 | [OECD-Mehreinnahmen und Fonds des Basler Standortpakets](budget-2027/oecd-mehreinnahmen-standortpaket.md) | Einzelbefund |
 
