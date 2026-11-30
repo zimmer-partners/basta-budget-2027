@@ -46,7 +46,7 @@ Die Nummern laufen über beide Listen gemeinsam und bleiben bestehen. Ansatzpunk
 | 14 | Welche Zinssätze liegen dem steigenden Zinsaufwand 2028–2030 zugrunde? | [Budgetanalyse](budget-2027/analyse-allgemeiner-teil.md) | offen | 29.11.2026 |
 | 15 | Worauf beruhen die unterschiedlichen Angaben zum Rückgang der Einkommenssteuern (rund 50, BB S. 12; 43.9, BB S. 20; 48, BB S. 27; 47.8, BB S. 298/315; FKom-Bericht S. 12 für die direkten Steuern natürlicher Personen: –45.5)? | [Budgetanalyse](budget-2027/analyse-allgemeiner-teil.md) | offen (verschiedene Angaben) | 29.11.2026 |
 | 16 | Enthält der Finanzplan den steigenden Wegfall der Bundes-Globalpauschalen (FKom-Bericht S. 53)? | [Budgetanalyse](budget-2027/analyse-allgemeiner-teil.md) | offen | 29.11.2026 |
-| 17 | Gibt es ein beziffertes Entlastungsziel der Generellen Aufgabenüberprüfung (GAP), und ist es im Finanzplan 2028–2030 enthalten? | [Budgetanalyse](budget-2027/analyse-allgemeiner-teil.md) | offen | 29.11.2026 |
+| 17 | Gibt es ein beziffertes Entlastungsziel der Generellen Aufgabenüberprüfung (GAP), und ist es im Finanzplan 2028–2030 enthalten? | [Budgetanalyse](budget-2027/analyse-allgemeiner-teil.md) | offen. Ansatzpunkt (30.11.2026): Das ED erwähnt ein «Entlastungsziel» der GAP und will u. a. deshalb auf eine Aufstockung beim Schulpsychologischen Dienst verzichten (FKom-Bericht S. 34); eine Bezifferung wurde nicht gefunden | 29.11.2026 |
 
 ## Soziales und Klima
 
