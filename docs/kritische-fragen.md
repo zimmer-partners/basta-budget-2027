@@ -17,6 +17,8 @@ Stand 30.11.2026. Verdichtung der [politischen](politische-fragen.md) und [techn
 
 ## Politische Fragen
 
+- **Zugang (1):** Stehen die Fördermittel allen offen, wie es das EFD-Q&A verlangt (EFD-Q&A S. 4/5)?
+- **Verwendung (47):** Gibt es Vorgaben oder Daten zur Verwendung durch die Empfänger, besonders zu Gewinnausschüttungen?
 - **Spardruck (18):** Rechtfertigen die geplanten Defizite Spardruck?
 - **Verteilung (29, 30):** Wofür werden die Mehrerträge aus der Gewinnsteuer eingesetzt? Was gilt als «Überschuss» im Sinne der Plattform?
 - **Genügt das? (35, 37):** Stipendien; Massnahmen für den Absenkpfad.
@@ -26,8 +28,6 @@ Stand 30.11.2026. Verdichtung der [politischen](politische-fragen.md) und [techn
 
 ### Fonds und Standortpaket
 
-- **Zugang (1):** Stehen die Fördermittel allen offen, wie es das EFD-Q&A verlangt (EFD-Q&A S. 4/5)?
-- **Verwendung (47):** Gibt es Vorgaben oder Daten zur Verwendung durch die Empfänger, besonders zu Gewinnausschüttungen?
 - **Fremdkapital (44):** Auf welcher Verpflichtung beruht die Zuordnung des Fonds für Innovation und des Fonds für Gesellschaft und Umwelt, und passt sie zur [HRM2-Fachempfehlung 08](https://www.srs-cspcp.ch/sites/default/files/pages/fe_08_0.pdf)?
 - **Zahlen (2, 3, 45, 46):** Netto-Belastung des Ergebnisses; Förderbeiträge und Bestände in den Planjahren; geplante Bestände und Entnahmen aller Fonds; Budgetwert von rund 500 gegenüber bewilligten 343.9 Mio. Fr.
 - **Standortförderungsfonds (42, 43):** Kommt 2027 die Tranche von 12.3 Mio. Fr.? Welcher Rahmen gilt für die Innovationsförderung?
