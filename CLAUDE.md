@@ -25,13 +25,13 @@
   - `sources/Q&A zur Umsetzung der OECD, G20-Mindestbesteuerung in der Schweiz 2023-04-efd.pdf`: Q&A des Eidgenössischen Finanzdepartements, April 2023.
   - `archive/`: Bericht der Finanzkommission zum Budget 2027 vom 19.11.2026 (zwei identische Dateien) und Medienmitteilung des Regierungsrats vom 10.09.2026.
   - Offizielle Quellen des Kantons Basel-Stadt, grosserrat.bs.ch, admin.ch.
-  - https://www.gesetzessammlung.bs.ch/: offizielle Gesetzessammlung. Zitieren mit SG-Nummer und Paragraf, z. B. «SG 910.200, § 5k»; bei Bedarf Stand der Fassung angeben.
+  - https://www.gesetzessammlung.bs.ch/: offizielle Gesetzessammlung. Gesetze mit ausgeschriebenem Namen und Paragraf zitieren, z. B. «Standortförderungsgesetz, § 5k»; kein Kürzel «SG». Die Erlassnummern stehen in `docs/kuerzel.md`. Bei Bedarf Stand der Fassung angeben.
   - Wikipedia, auch für Zahlen. Dabei die angegebenen Primärquellen recherchieren, prüfen und mitnennen. Ist eine Zahl dort nicht belegt, offen sagen.
 - Bei anderen Quellen und in Zweifelsfällen zuerst fragen.
 - Widersprechen sich Quellen, beide Werte nennen und auf den Widerspruch hinweisen.
 
 ## Fonds
-- Zur Abgrenzung gilt `docs/grundlagen/fonds.md`. Fonds immer mit vollem Namen nennen.
+- Zur Abgrenzung gilt `docs/grundlagen/fonds.md`. Immer den konkreten Namen eines Fonds nennen, in Antworten und Dokumenten, auch bei Wiederholungen. Keine Sammelbezeichnungen wie «der Fonds», «die zwei Fonds» oder «Standortpaket-Fonds»: Es muss stets klar erkennbar sein, ob der Standortförderungsfonds oder ein anderer gemeint ist.
 - «Standortförderungsfonds» (§ 5 StaföG) nie für die zwei Fonds nach § 5k verwenden. «Innovationsförderung» (Programme im Standortförderungsfonds) nicht mit dem «Fonds für Innovation» verwechseln.
 
 ## Dokumente des Grossen Rats
@@ -55,7 +55,9 @@
 ## Zitieren und prüfen
 - Jede Zahl mit Fundstelle angeben, z. B. «Budgetbericht, S. 13».
 - Seitenangaben bei allen Dokumenten immer nach den **im Dokument gedruckten Seitenzahlen**, nie nach der Zählung des PDF-Viewers.
-- Bei jeder Seitenangabe direkt angeben, auf welches Dokument sie sich bezieht, im Chat wie in Dokumenten, auch in Tabellen und bei Wiederholungen. Kürzel sind zulässig, wenn sie erklärt sind (z. B. «BB S. 13»).
+- Bei jeder Seitenangabe direkt angeben, auf welches Dokument sie sich bezieht, im Chat wie in Dokumenten, auch in Tabellen und bei Wiederholungen. Kürzel sind zulässig, wenn sie erklärt sind (in Dokumenten z. B. «BB S. 13»).
+- Jedes Kürzel bezeichnet genau eine Quelle; alle Quellen müssen unterscheidbar bleiben.
+- In Antworten im Gespräch Quellen und Gesetze ausgeschrieben nennen, ohne Kürzel (z. B. «Budgetbericht, S. 13»).
 - Die Kürzel werden in `docs/kuerzel.md` gepflegt. Neue Dokumente (Quellen und eigene) dort einordnen und die Kürzel daraus verwenden.
 - Nur zum Auffinden im Budgetbericht: PDF-Seite = gedruckte Seite + 2 (stichprobenweise geprüft).
 - Einheit und Bezugsgrösse nennen (Fr. / Mio. Fr.; Budget, Rechnung oder Finanzplan; Jahr).
