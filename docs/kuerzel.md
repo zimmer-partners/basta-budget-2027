@@ -18,6 +18,13 @@ Verzeichnis der Kürzel, mit denen in diesem Projekt Dokumente zitiert werden. N
 | **FKom-Bericht** | Bericht der Finanzkommission zum Budget 2027 mit Mitbericht der Bildungs- und Kulturkommission, 26.5533.01, 19.11.2026 | «Seite n/72» | `archive/` (zwei identische Dateien); [bs-docs](https://bs-docs.oio.ch/pdf/26.5533.01) |
 | **MM-Budget** | Medienmitteilung des Regierungsrats zum Budget 2027, 10.09.2026 | noch ohne Seitenzitat | `archive/` |
 
+## Legislaturplanung
+
+| Kürzel | Dokument | Seitenangabe | Ablage / Zugang |
+|---|---|---|---|
+| **LP** | Legislaturplan 2025–2029 des Regierungsrats, September 2025 | gedruckte Seitenzahl | [media.bs.ch](https://media.bs.ch/original_file/0cf7119635c5b59434ee4dde948be571406a2858/legislaturplan-2025-2029.pdf) |
+| **LP-Ü** | Legislatur 2025–2029, Schwerpunkte (Kurzübersicht), 1. Auflage September 2025 | ohne gedruckte Seitenzahlen | [media.bs.ch](https://media.bs.ch/original_file/72e87aa87d77478b450a3e7a23169e26a104bfbc/legislatur-2025-2029-schwerpunkte.pdf) |
+
 ## Parteidokumente
 
 | Kürzel | Dokument | Seitenangabe | Ablage / Zugang |
@@ -112,6 +119,7 @@ Schweizerisches Rechnungslegungsgremium für den öffentlichen Sektor (SRS-CSPCP
 | [Analyse der BastA-Wahlplattform](grundlagen/analyse-wahlplattform-2026.md) | Grundlagen, zum Entwurf PF |
 | [OECD-Mindestbesteuerung und Ergänzungssteuer](grundlagen/oecd-ergaenzungssteuer.md) | Grundlagen, Erklärseite |
 | [Bodenerwerb durch den Kanton](grundlagen/bodenerwerb.md) | Grundlagen: Recht, Finanzen, Praxis, politischer Stand |
+| [Legislaturplan 2025–2029](grundlagen/legislaturplan-2025-2029.md) | Grundlagen: Zusammenfassung von LP und LP-Ü |
 | [Analyse allgemeiner Teil](budget-2027/analyse-allgemeiner-teil.md) | BB S. 1–37 |
 | [OECD-Mehreinnahmen und Fonds des Basler Standortpakets](budget-2027/oecd-mehreinnahmen-standortpaket.md) | Einzelbefund |
 

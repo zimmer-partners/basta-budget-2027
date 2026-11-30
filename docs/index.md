@@ -16,6 +16,7 @@ Arbeitsdokumente zum Budget 2027.
 - [Analyse der BastA-Wahlplattform (Entwurf)](grundlagen/analyse-wahlplattform-2026.md)
 - [OECD-Mindestbesteuerung und Ergänzungssteuer (Erklärseite)](grundlagen/oecd-ergaenzungssteuer.md)
 - [Bodenerwerb durch den Kanton Basel-Stadt](grundlagen/bodenerwerb.md)
+- [Legislaturplan 2025–2029 (Zusammenfassung)](grundlagen/legislaturplan-2025-2029.md)
 
 ## Budget 2027
 
