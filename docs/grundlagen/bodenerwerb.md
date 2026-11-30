@@ -39,6 +39,20 @@ Stand 30.11.2026. Online-Recherche durch einen KI-Subagenten; die tragenden Befu
 
 Ob und wie Basel-Stadt ein Vorkaufsrecht einführen könnte, ist damit **nicht abschliessend geklärt**.
 
+### Gerichtspraxis: BGE 142 I 76 (Genf)
+
+Am 30.11.2026 für diese Frage zur Verwendung freigegeben. Gelesen: der amtlich publizierte Auszug (deutsche Regeste, französische Erwägungen), [bger.ch](https://search.bger.ch/ext/eurospider/live/de/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F142-I-76%3Ade&lang=de&type=show_document).
+
+| Befund | Fundstelle |
+|---|---|
+| Der Fall betrifft das Vorkaufsrecht einer Genfer Gemeinde an einem bestehenden Wohnhaus mit 32 Wohnungen, gestützt auf ein kantonales Gesetz, das Kanton und Gemeinden berechtigt. Die Beschwerden wurden abgewiesen. | BGE 142 I 76, S. 78–85 |
+| Die Ausübung ist ein schwerer Eingriff in die Eigentumsgarantie. Sie braucht ein Gesetz im formellen Sinn, ein öffentliches Interesse und Verhältnismässigkeit; auch die Wirtschaftsfreiheit ist berührt. | E. 3.1, S. 79 |
+| Das Genfer Recht erlaubt die Ausübung nur zum Bau gemeinnützigen Wohnraums. Beim bestehenden Haus genügte angesichts der Wohnungsnot die plausibel gemachte Aufstockung mit 2 bis 5 solchen Wohnungen. | E. 3.2–3.5, S. 79–85 |
+| Die Verkäuferin hätte denselben Preis erhalten wie mit dem privaten Vertrag; das floss in die Interessenabwägung ein. | E. 3.5.2, S. 85 |
+| Bei örtlichen Verhältnissen übt das Bundesgericht Zurückhaltung. | E. 3.3, S. 80 |
+
+**Einordnung (eigene):** Der Entscheid zeigt, dass ein gesetzliches Vorkaufsrecht für Wohnzwecke verfassungsrechtlich haltbar sein kann. Er sagt nicht, dass jede Ausgestaltung zulässig wäre. Ob er sich auf Basel-Stadt übertragen lässt, und spätere Praxis oder Rechtsänderungen, wurden nicht geprüft.
+
 ## 3. Finanzen
 
 | Befund | Fundstelle |
@@ -77,6 +91,20 @@ Einen eigenen Budgetkredit oder eine Obergrenze für Käufe ins Finanzvermögen 
 
 **Ohne Kauf:** Auf Transformationsarealen über 15'000 m² mit Wohnanteil muss mindestens ein Drittel der neu für Wohnen geplanten Bruttogeschossfläche dauerhaft gemeinnützig vermietet werden ([Bau- und Planungsgesetz](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/730.100), § 101a).
 
+### Medienberichte zu den Käufen
+
+Keine amtlichen Quellen. Am 30.11.2026 für diese Frage zur Verwendung freigegeben und im Original gelesen.
+
+| Bericht | Aussage |
+|---|---|
+| [SRF, Regionaljournal Basel, 19.05.2026](https://www.srf.ch/news/schweiz/fuer-guenstige-mieten-basel-stadt-kauft-600-wohnungen-das-sorgt-auch-fuer-kritik) | Zu Surinam und Horburg: «Über den Preis wurde Stillschweigen vereinbart. Er liege aber im tiefen dreistelligen Millionenbereich, hiess es an einer Medienkonferenz.» |
+| ebenda | Finanzdirektorin Tanja Soland (SP): Der Anteil günstiger Wohnungen steige von rund 14 auf 15 Prozent. Zur Miete: «Der Kanton steht nicht dafür, dass er teurer vermietet.» |
+| ebenda | Der Bericht nennt Kritik von bürgerlicher Seite (Eingriff in den Markt, Konkurrenz zu Privaten); die LDP verlangt u. a. Auskunft zu Preis und Zustand. |
+| [blue News](https://www.bluewin.ch/de/news/schweiz/millionen-deal-in-basel-kanton-sichert-land-fuer-guenstige-wohnungen-li.3241896), gestützt auf SRF | **Widerspruch in sich:** Die Zusammenfassung nennt einen «hohen», der Text einen «tiefen» dreistelligen Millionenbetrag. Für den Preis ist SRF massgebend. |
+| [Immobilien Business, 29.03.2016](https://www.immobilienbusiness.ch/en/allgemein/2016-03-29/basel-stadt-erwirbt-rosental-areal/) (englisch) | Rosental, Erwerb ins Finanzvermögen, rund 47'000 m²: Kaufpreis nicht bekannt gegeben. Der Buchwert solle rund 300 Mio. Fr. betragen (nur als Hörensagen formuliert, **kein Kaufpreis**). Laut Kanton erlaubten Preis und Mietverträge eine marktübliche Bruttorendite. |
+| [Immobilien Business, 16.01.2019](https://www.immobilienbusiness.ch/en/regionen/2019-01-16/basel-kanton-und-pkbs-kaufen-syngenta-areal/) (englisch) | Syngenta-Areal, Kanton gemeinsam mit der Pensionskasse Basel-Stadt: Stillschweigen über den Preis. |
+| [Moneycab](https://www.moneycab.com/dossiers/basel-stadt-erwirbt-ein-wohnareal-im-herzen-kleinbasels/) | Clara-Areal: 22'750 m², 200 Wohnungen in eigener Bewirtschaftung, Verkäuferin Vischer & Co.; im gelesenen Text kein Preis. |
+
 ## 5. Wie dauerhaft ist der Entzug?
 
 - § 50b ist Gesetzesrecht und damit änderbar (eigene Folgerung). Er schützt nur Immobilien im Kanton und lässt Verkäufe bei entsprechender Flächenbilanz zu.
@@ -102,10 +130,8 @@ Einen eigenen Budgetkredit oder eine Obergrenze für Käufe ins Finanzvermögen 
 
 ## 8. Offen
 
-1. Kaufpreis, Renditeannahme und Verbuchungsjahr von Surinam und Horburg. Nicht gelesen: das Ratsprotokoll zur mündlich beantworteten Interpellation 26.5203.
+1. Genauer Kaufpreis (laut SRF «tiefer dreistelliger Millionenbereich»), Renditeannahme und Verbuchungsjahr von Surinam und Horburg. Nicht gelesen: das Ratsprotokoll zur mündlich beantworteten Interpellation 26.5203.
 2. Zählt das Finanzvermögen der Einwohnergemeinde in die Nettoschuld des Kantons?
 3. Der Regierungsrat verweist auf einen «§ 52a des Finanzhaushaltgesetzes» (25.5089.02, S. 5/6); in der geltenden Fassung wurde er nicht gefunden.
 4. Höhe der «finanziellen Mindestrenditen» (26.5287.02, S. 4/6).
 5. Rechtliche Möglichkeit eines kantonalen Vorkaufsrechts; Enteignung für Wohnzwecke.
-
-**Nicht verwendet, Freigabe nötig:** Medienberichte (u. a. [SRF zum Kauf 2026](https://www.srf.ch/news/schweiz/fuer-guenstige-mieten-basel-stadt-kauft-600-wohnungen-das-sorgt-auch-fuer-kritik)) und der Bundesgerichtsentscheid BGE 142 I 76 (bger.ch) zu einem Genfer Vorkaufsrecht.

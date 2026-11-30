@@ -73,5 +73,5 @@ Die Nummern laufen über beide Listen gemeinsam und bleiben bestehen. Ansatzpunk
 
 | Nr. | Frage | Herkunft | Status | Aufgenommen |
 |---|---|---|---|---|
-| 51 | Kaufpreis, Renditeannahme und Verbuchungsjahr der Areale «im Surinam» und «Horburg»? Zählt das Finanzvermögen der Einwohnergemeinde in die Nettoschuld des Kantons? Welche Bestimmung meint der Verweis auf «§ 52a des Finanzhaushaltgesetzes» (25.5089.02, S. 5/6)? | [Bodenerwerb](grundlagen/bodenerwerb.md) | offen | 30.11.2026 |
+| 51 | Kaufpreis, Renditeannahme und Verbuchungsjahr der Areale «im Surinam» und «Horburg»? Zählt das Finanzvermögen der Einwohnergemeinde in die Nettoschuld des Kantons? Welche Bestimmung meint der Verweis auf «§ 52a des Finanzhaushaltgesetzes» (25.5089.02, S. 5/6)? | [Bodenerwerb](grundlagen/bodenerwerb.md) | offen; zum Preis laut SRF nur «tiefer dreistelliger Millionenbereich» ([Bodenerwerb](grundlagen/bodenerwerb.md), Abschnitt 4) | 30.11.2026 |
 | 52 | Ist die Nettoschuldenquote in Promille oder Prozent angegeben, und welches Vorzeichen gilt für die Nettoschulden (BB S. 30 und 32)? | [Bodenerwerb](grundlagen/bodenerwerb.md) | offen; das Finanzhaushaltgesetz, § 4, nennt Promille | 30.11.2026 |
