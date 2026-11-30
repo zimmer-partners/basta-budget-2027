@@ -26,6 +26,7 @@
   - `archive/`: Bericht der Finanzkommission zum Budget 2027 vom 19.11.2026 (zwei identische Dateien) und Medienmitteilung des Regierungsrats vom 10.09.2026.
   - Offizielle Quellen des Kantons Basel-Stadt, grosserrat.bs.ch, admin.ch.
   - https://www.gesetzessammlung.bs.ch/: offizielle Gesetzessammlung. Gesetze mit ausgeschriebenem Namen und Paragraf zitieren, z. B. «Standortförderungsgesetz, § 5k»; kein Kürzel «SG». Die Erlassnummern stehen in `docs/kuerzel.md`. Bei Bedarf Stand der Fassung angeben.
+  - https://www.srs-cspcp.ch/: Fachempfehlungen, Auslegungen und Handbuch zum Rechnungslegungsmodell HRM2. Immer mit Link zitieren.
   - Wikipedia, auch für Zahlen. Dabei die angegebenen Primärquellen recherchieren, prüfen und mitnennen. Ist eine Zahl dort nicht belegt, offen sagen.
 - Bei anderen Quellen und in Zweifelsfällen zuerst fragen.
 - Widersprechen sich Quellen, beide Werte nennen und auf den Widerspruch hinweisen.
