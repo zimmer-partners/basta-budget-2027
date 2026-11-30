@@ -23,7 +23,8 @@
 - **Jede andere Quelle immer nennen.**
 - Ohne Rückfrage verwendbar:
   - `sources/Q&A zur Umsetzung der OECD, G20-Mindestbesteuerung in der Schweiz 2023-04-efd.pdf`: Q&A des Eidgenössischen Finanzdepartements, April 2023.
-  - `archive/`: Bericht der Finanzkommission zum Budget 2027 vom 19.11.2026 (zwei identische Dateien) und Medienmitteilung des Regierungsrats vom 10.09.2026.
+  - `sources/Bericht der Finanzkommission zum Budget 2027.pdf`: Bericht der Finanzkommission zum Budget 2027 vom 19.11.2026 (26.5533.01). Zwei identische Dateien liegen zudem in `archive/`.
+  - `archive/`: Medienmitteilung des Regierungsrats vom 10.09.2026.
   - Offizielle Quellen des Kantons Basel-Stadt, grosserrat.bs.ch, admin.ch.
   - https://www.gesetzessammlung.bs.ch/: offizielle Gesetzessammlung. Gesetze mit ausgeschriebenem Namen und Paragraf zitieren, z. B. «Standortförderungsgesetz, § 5k»; kein Kürzel «SG». Die Erlassnummern stehen in `docs/kuerzel.md`. Bei Bedarf Stand der Fassung angeben.
   - https://www.srs-cspcp.ch/: Fachempfehlungen, Auslegungen und Handbuch zum Rechnungslegungsmodell HRM2. Immer mit Link zitieren.

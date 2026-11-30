@@ -15,7 +15,7 @@ Verzeichnis der Kürzel, mit denen in diesem Projekt Dokumente zitiert werden. N
 | Kürzel | Dokument | Seitenangabe | Ablage / Zugang |
 |---|---|---|---|
 | **BB** | Budgetbericht Kanton Basel-Stadt 2027, Bericht des Regierungsrats an den Grossen Rat. Der enthaltene Grossratsbeschluss ist ein Entwurf. | gedruckte Seitenzahl | `sources/` |
-| **FKom-Bericht** | Bericht der Finanzkommission zum Budget 2027 mit Mitbericht der Bildungs- und Kulturkommission, 26.5533.01, 19.11.2026 | «Seite n/72» | `archive/` (zwei identische Dateien); [bs-docs](https://bs-docs.oio.ch/pdf/26.5533.01) |
+| **FKom-Bericht** | Bericht der Finanzkommission zum Budget 2027 mit Mitbericht der Bildungs- und Kulturkommission, 26.5533.01, 19.11.2026 | «Seite n/72» | `sources/` (identische Kopien in `archive/`); [bs-docs](https://bs-docs.oio.ch/pdf/26.5533.01) |
 | **MM-Budget** | Medienmitteilung des Regierungsrats zum Budget 2027, 10.09.2026 | noch ohne Seitenzitat | `archive/` |
 
 ## Legislaturplanung
