@@ -4,6 +4,7 @@ Arbeitsdokumente zum Budget 2027.
 
 ## Laufend
 
+- [Kritische Fragen auf einer Seite](kritische-fragen.md)
 - [Offene, interessante Fragen](offene-fragen.md)
 
 ## Grundlagen
