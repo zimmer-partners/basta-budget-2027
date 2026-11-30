@@ -31,6 +31,7 @@ Verzeichnis der Kürzel, mit denen in diesem Projekt Dokumente zitiert werden. N
 | Erlass | Erlassnummer |
 |---|---|
 | Finanzhaushaltgesetz (Gesetz über den kantonalen Finanzhaushalt) | [610.100](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/610.100) |
+| Verordnung zum Finanzhaushaltgesetz | [610.110](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/610.110) |
 | Staatsbeitragsgesetz | [610.500](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/610.500) |
 | Steuergesetz (Gesetz über die direkten Steuern) | [640.100](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/640.100) |
 | Standortförderungsgesetz | [910.200](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/910.200) |
@@ -54,6 +55,14 @@ Schweizerisches Rechnungslegungsgremium für den öffentlichen Sektor (SRS-CSPCP
 |---|---|---|---|
 | **JB** | Jahresbericht 2025 des Kantons Basel-Stadt, mit Jahresrechnung | gedruckte Seitenzahl (PDF-Seite = gedruckte Seite + 2, an den zitierten Seiten geprüft) | [media.bs.ch](https://media.bs.ch/original_file/fc85e1a406f662bdb998217907f5f195e0f74029/jahresbericht-2025.pdf); [Übersichtsseite](https://www.bs.ch/regierungsrat/berichte-des-regierungsrates) |
 | – | Anhänge zum Budgetbericht 2027 | bisher nicht zitiert; nur nach «Fonds» durchsucht (kein Treffer) | [media.bs.ch](https://media.bs.ch/original_file/f6ac9d44580cf1dc5c453e0406e8b23ca4a0ecc6/anhang-zum-budgetbericht-2027.pdf) |
+
+## Immobilien im Finanzvermögen
+
+| Kürzel | Dokument | Seitenzählung | Link |
+|---|---|---|---|
+| **IMS-FV** | Immobilienstrategie für das Finanzvermögen des Kantons Basel-Stadt, 03.11.2020 | gedruckte Seitenzahl | [media.bs.ch](https://media.bs.ch/original_file/e11b040f04c04f93dda0a4e16214504854680eb6/immobilienstrategie-finanzvermoegen-0.pdf) |
+| **IBS-FV-JB 2025** | Immobilien Basel-Stadt: Jahresbericht 2025 zu den Immobilien im Finanzvermögen | gedruckte Seitenzahl | [media.bs.ch](https://media.bs.ch/original_file/858714da660ca9e027a4fa50647531cadeb5a262/jahresbericht-2025-fv.pdf) |
+| **IBS-FV-JB 2024** | Dasselbe für 2024 (nur Textsuche) | gedruckte Seitenzahl | [media.bs.ch](https://media.bs.ch/original_file/aa31944fb88ce44858f0020bd19af779cf3e8b45/jahresbericht-immobilien-im-finanzvermoegen-2024.pdf) |
 
 ## Innovationsförderung 2023/24–2030 (Standortförderungsfonds)
 

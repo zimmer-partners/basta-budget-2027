@@ -47,6 +47,12 @@ Die Nummern laufen über beide Listen gemeinsam und bleiben bestehen. Ansatzpunk
 | 35 | Reichen die budgetierten Stipendien für ein «grosszügiges Stipendienwesen»? (Bezug: Stipendien (PF S. 9)) | [Plattform-Analyse](grundlagen/analyse-wahlplattform-2026.md) | offen; Ansatzpunkte in der [Plattform-Analyse](grundlagen/analyse-wahlplattform-2026.md), Abschnitt 5 | 29.11.2026 |
 | 37 | Reichen die Massnahmen für den Absenkpfad? (Bezug: Netto-Null 2037 (PF S. 16)) | [Plattform-Analyse](grundlagen/analyse-wahlplattform-2026.md) | offen; Ansatzpunkte in der [Plattform-Analyse](grundlagen/analyse-wahlplattform-2026.md), Abschnitt 5 | 29.11.2026 |
 
+## Liegenschaften im Finanzvermögen
+
+| Nr. | Frage | Herkunft | Status | Aufgenommen |
+|---|---|---|---|---|
+| 48 | **Liegenschaftsrendite:** Wie hoch soll die «angemessene Rendite» der Liegenschaften im Finanzvermögen sein, wer legt das fest, und wie wird sie gegenüber dem Ziel von preisgünstigem Wohnraum gewichtet? [Details](#details-zu-frage-48) | Gespräch, BB S. 301 | offen; keine bezifferte Vorgabe gefunden | 30.11.2026 |
+
 ## Details zu Frage 1
 
 **Frage:** Erfüllt das Basler Standortpaket die Vorgabe, dass Fördermittel allen Unternehmen offenstehen müssen, die beispielsweise die geförderte Tätigkeit ausüben (EFD-Q&A S. 4/5)?
@@ -77,3 +83,46 @@ Die Nummern laufen über beide Listen gemeinsam und bleiben bestehen. Ansatzpunk
 - Welche weiteren Bestimmungen der Verordnung beschränken den Zugang, etwa im Bereich Umwelt?
 - Welche massgebenden Vorgaben (OECD, Bund) gelten heute?
 - Liegt eine amtliche oder externe Beurteilung der Vereinbarkeit vor?
+
+## Details zu Frage 48
+
+**Wo ist von der «angemessenen Rendite» die Rede?**
+
+| Fundstelle | Inhalt |
+|---|---|
+| Verordnung zum Finanzhaushaltgesetz, § 54 Abs. 1 lit. a | Immobilien Basel-Stadt ist zuständig für das Immobilienmanagement des Finanzvermögens «entsprechend seiner Zweckbestimmung zur Erzielung einer angemessenen Rendite unter Berücksichtigung der wirtschaftlichen, ökologischen und gesellschaftlichen Nachhaltigkeit» |
+| IMS-FV S. 3 (vom Regierungsrat am 03.11.2020 genehmigt, IMS-FV S. 12) | Gleiche Formulierung |
+| BB S. 301; JB S. 325 | Der Kanton verfolge «gemäss dem Finanzhaushaltsgesetz» sozial-, wirtschafts- und umweltpolitische Ziele «unter Erzielung einer angemessenen Rendite» |
+
+**Abweichung zur Zuschreibung im Budgetbericht:** Im Gesetzestext des Finanzhaushaltgesetzes (Fassung in Kraft seit 12.03.2026) kommt das Wort «Rendite» nicht vor (Textsuche), ebenso wenig in den durchsuchten früheren Fassungen ab 25.07.2010. § 50 Abs. 4 verlangt, bei Bewirtschaftung und Entwicklung des Finanzvermögens die wirtschaftliche, ökologische und gesellschaftliche Nachhaltigkeit zu berücksichtigen. §§ 50a und 50b betreffen aktive Bodenpolitik und Veräusserungseinschränkung. Die Formulierung zur Rendite steht in der Verordnung. Weshalb BB und JB auf das Gesetz verweisen, steht nicht in den geprüften Quellen.
+
+**Wie hoch ist sie?** Eine bezifferte Vorgabe wurde nicht gefunden: weder in § 54 der Verordnung noch in der IMS-FV. Auch die Textsuche in den IBS-FV-JB 2024 und 2025 nach «Zielrendite», «Zielwert», «Zielvorgabe» und «Benchmark» ergab keinen Treffer. Interne Vorgaben, Regierungsratsbeschlüsse und Grossratsdokumente wurden nicht geprüft.
+
+**Erzielte Werte (keine Zielwerte):** Der Total Return umfasst laufenden Cashflow und Wertänderung (IBS-FV-JB 2025 S. 19; BB S. 303).
+
+| Total Return Finanzvermögen in % | 2023 | 2024 | 2025 | 2026 | 2027 |
+|---|---|---|---|---|---|
+| BB S. 303 (2023–2025 Ist, 2026–2027 Prognose) | 2.1 | 2.5 | 3.4 | 2.6 | 3.2 |
+
+- **Widerspruch für 2025:** 3.4 % (BB S. 303; JB S. 327) gegenüber 3.6 % (IBS-FV-JB 2025 S. 17 und 20). Eine Erklärung wurde dort nicht gefunden.
+
+| Rendite 2025 in %, Marktwert-Kategorie (IBS-FV-JB 2025 S. 20) | Netto-Cashflow | Wertänderung | Total Return |
+|---|---|---|---|
+| Baurechte | 2.5 | 3.4 | 5.9 |
+| Liegenschaften (einschliesslich Geschäftsliegenschaften, Parkhäuser, Spezialobjekte, Entwicklungsprojekte) | 2.0 | 0.0 | 2.0 |
+| Grünflächen | 0.2 | 0.2 | 0.4 |
+| Gesamt | 2.2 | 1.4 | 3.6 |
+
+- Eine eigene Rendite für Wohnungen weist diese Tabelle nicht aus.
+
+**Ansatzpunkte zum Verhältnis zum preisgünstigen Wohnraum:**
+
+| Befund | Fundstelle |
+|---|---|
+| Liegenschaften werden grundsätzlich zu Marktkonditionen vermietet; ausgenommen sind das Wohnbauprogramm 1000+, «Sicheres Wohnen im Alter» und weitere Pilotprojekte | IMS-FV S. 10 |
+| Neue Wohnungen im Finanzvermögen sollen 15–20 % unter den durchschnittlichen Angebotsmieten vergleichbarer Wohnungen vermietet werden; Instrument ist die Kostenmiete. Der Abschlag setzt Belegungs- und Einkommensvorgaben voraus | IMS-FV S. 6 |
+| Neu entstehende Wohnungen werden «grösstenteils» nach dem Mietvertrag Plus vermietet: 20 % unter der Nettomarktmiete, wenn u. a. Vorgaben zu Belegung, Einkommen und Vermögen erfüllt sind | JB S. 325 |
+| Baurechte werden «prinzipiell» zu Marktkonditionen abgegeben | IMS-FV S. 8 |
+| Die fünf strategischen Grundsätze bilden keine Priorisierung ab; eine Zahl zur Gewichtung gegenüber der Rendite wurde nicht gefunden | IMS-FV S. 4 |
+
+**Noch zu prüfen:** Gibt es Beschlüsse des Regierungsrats mit einer Zielrendite oder Vorstösse im Grossen Rat dazu? Wie wird die Rendite bei einzelnen Mieten und Baurechtszinsen angewendet? Gilt eine überarbeitete Strategie (laut IMS-FV S. 3 mindestens alle vier Jahre zu überprüfen)?

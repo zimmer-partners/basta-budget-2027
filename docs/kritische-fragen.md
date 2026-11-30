@@ -19,6 +19,7 @@ Stand 30.11.2026. Verdichtung der [politischen](politische-fragen.md) und [techn
 
 - **Zugang (1):** Stehen die Fördermittel allen offen, wie es das EFD-Q&A verlangt (EFD-Q&A S. 4/5)?
 - **Verwendung (47):** Gibt es Vorgaben oder Daten zur Verwendung durch die Empfänger, besonders zu Gewinnausschüttungen?
+- **Liegenschaftsrendite (48):** Wie hoch soll die «angemessene Rendite» im Finanzvermögen sein (BB S. 301), und wie wird sie gegenüber preisgünstigem Wohnraum gewichtet? Eine bezifferte Vorgabe wurde nicht gefunden.
 - **Spardruck (18):** Rechtfertigen die geplanten Defizite Spardruck?
 - **Verteilung (29, 30):** Wofür werden die Mehrerträge aus der Gewinnsteuer eingesetzt? Was gilt als «Überschuss» im Sinne der Plattform?
 - **Genügt das? (35, 37):** Stipendien; Massnahmen für den Absenkpfad.
