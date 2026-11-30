@@ -6,7 +6,7 @@ title: Analyse Budgetbericht 2027, allgemeiner Teil
 
 > **Status der Quellen:** Der Budgetbericht ist der Bericht des Regierungsrats an den Grossen Rat. Der darin enthaltene Grossratsbeschluss ist ein **Entwurf**. Die BastA-Wahlplattform ist ein **ENTWURF** für ein Grundsatzpapier. Alle Seitenangaben nach den im Dokument gedruckten Seitenzahlen.
 
-Abkürzungen: **BB** = Budgetbericht Kanton Basel-Stadt 2027 (`sources/`). **FKom** = Bericht der Finanzkommission zum Budget 2027, Nr. 26.5533.01 vom 19.11.2026 (`archive/`). **PF** = BastA-Wahlplattform 2026 (ENTWURF). **RS** = Ratschlag 24.0790.01. Vollständiges [Kürzelverzeichnis](../kuerzel.md). Beträge in Mio. Fr., wenn nicht anders vermerkt. R = Rechnung, B = Budget, FP = Finanzplan.
+Abkürzungen: **BB** = Budgetbericht Kanton Basel-Stadt 2027 (`sources/`). **FKom-Bericht** = Bericht der Finanzkommission zum Budget 2027, Nr. 26.5533.01 vom 19.11.2026 (`archive/`). **PF** = BastA-Wahlplattform 2026 (ENTWURF). **SP-RS** = Ratschlag 24.0790.01 zum Basler Standortpaket. «FKom» ohne Zusatz meint die Finanzkommission. Vollständiges [Kürzelverzeichnis](../kuerzel.md). Beträge in Mio. Fr., wenn nicht anders vermerkt. R = Rechnung, B = Budget, FP = Finanzplan.
 
 ## 1. Steckbrief und Gegenstand
 
@@ -16,16 +16,16 @@ Abkürzungen: **BB** = Budgetbericht Kanton Basel-Stadt 2027 (`sources/`). **FKo
 | Nicht Gegenstand | Kapitel 3 ff. (Departemente, Finanzberichterstattung, Investitionen, Personal, Staatsbeiträge). Einzelne Stellen dort nur zur Klärung nachgeschlagen und als «ausserhalb BB S. 1–37» gekennzeichnet. |
 | Gesamtergebnis B27 | +43.2 Mio. Fr. (BB S. 11) |
 | Finanzplan 2028–2030 | Defizite von –67.7, –72.5, –98.2 Mio. Fr. (BB S. 32) |
-| Kernthemen des Berichts | höhere Gewinnsteuern (OECD-Mindestbesteuerung), Fondsäufnung Standortpaket 500 Mio. Fr., steigende NFA-Zahlungen, erstmals «Planungsprioritäten», Defizite und Nettoschulden ab 2028 |
+| Kernthemen des Berichts | höhere Gewinnsteuern (OECD-Mindestbesteuerung), Äufnung des Fonds für Innovation und des Fonds für Gesellschaft und Umwelt (500 Mio. Fr.), steigende NFA-Zahlungen, erstmals «Planungsprioritäten», Defizite und Nettoschulden ab 2028 |
 
 ## 2. Kurzfassung
 
-- **Überschuss nach Fondsäufnung:** Das Gesamtergebnis von 43.2 Mio. Fr. enthält eine Äufnung der Standortpaket-Fonds von 500 Mio. Fr., dem gesetzlichen Höchstwert (BB S. 12, 15). Auch der Finanzplan rechnet jedes Jahr mit 500 Mio. Fr. (BB S. 32). Gemäss den Buchungen im BB belastet die Äufnung das Gesamtergebnis; die Formulierung der FKom weicht davon ab. Die budgetierte Refinanzierung der Förderbeiträge aus den Fonds liegt in ähnlicher Höhe (Abschnitt 5.4).
+- **Überschuss nach der Äufnung für das Standortpaket:** Das Gesamtergebnis von 43.2 Mio. Fr. enthält eine Äufnung des Fonds für Innovation und des Fonds für Gesellschaft und Umwelt von zusammen 500 Mio. Fr., dem gesetzlichen Höchstwert (BB S. 12, 15). Auch der Finanzplan rechnet jedes Jahr mit 500 Mio. Fr. (BB S. 32). Gemäss den Buchungen im BB belastet die Äufnung das Gesamtergebnis; die Formulierung der FKom weicht davon ab. Die budgetierte Refinanzierung der Förderbeiträge aus diesen beiden liegt in ähnlicher Höhe (Abschnitt 5.4).
 - **Gewinnsteuern +682 Mio. Fr. sind kein Nettoplus in dieser Höhe:** Gleichzeitig sinkt die Ergänzungssteuer um 374.3 Mio. Fr.; 100 Mio. Fr. sind ein Einmaleffekt (BB S. 20). Netto steigen Gewinnsteuern plus Ergänzungssteuer um rund 286 Mio. Fr. (eigene Berechnung, Abschnitt 5.2).
 - **Abhängigkeit von Unternehmenssteuern:** Der Regierungsrat selbst nennt deren Schwankungen als zentrales Risiko (BB S. 23). Eine Quantifizierung (Szenarien, Bandbreiten) steht nicht in BB S. 1–37.
 - **Defizite und Schulden im Verhältnis:** Die Defizite 2028–2030 entsprechen 1.1–1.5 % des Betriebsaufwands (eigene Berechnung). Die Nettoschuldenquote steigt bis 2030 auf 1.1 ‰, der Grenzwert der Schuldenbremse liegt bei 6.5 ‰ (BB S. 30).
 - **Sozialbereich:** Entlastungen u. a. bei Prämienverbilligung (–4.5), Behindertenhilfe (–2.0, wegen verzögerter Projekte) und Ergänzungsleistungen (–1.0); Mehrkosten u. a. bei Sozialhilfe (+10.6) und durch das Entlastungspaket des Bundes (+10.3) (BB S. 16–17).
-- **Planungsprioritäten ohne Beträge:** Klimaschutz, Sicherheit, Innovation (BB S. 13). Laut FKom lassen sie «keine direkten Rückschlüsse auf die dafür budgetierten finanziellen Mittel zu» (FKom S. 21).
+- **Planungsprioritäten ohne Beträge:** Klimaschutz, Sicherheit, Innovation (BB S. 13). Laut FKom lassen sie «keine direkten Rückschlüsse auf die dafür budgetierten finanziellen Mittel zu» (FKom-Bericht S. 21).
 - **Lücke im allgemeinen Teil:** Die Generelle Aufgabenüberprüfung (GAP), in der die Departemente 2027 Massnahmen erarbeiten, wird in BB S. 1–37 nicht erwähnt (Textsuche; sie steht erst im Kapitel Finanzdepartement, BB S. 158 und 165).
 
 ## 3. Beschlussentwurf (BB S. 10)
@@ -46,7 +46,7 @@ Der Regierungsrat beantragt die Annahme des Beschlussentwurfs. Zu genehmigen sin
 
 Summen nachgerechnet (eigene Berechnung): –257’220’850 + 300’385’438 = 43’164’588; –557’967’085 + 44’727’673 = –513’239’412.
 
-**Einordnung FKom:** Die FKom beantragt ein Gesamtergebnis von 42’721’588 Fr. (–443’000 Fr.): Kürzung Staatskanzlei um 145’000 Fr. (Gaststaatpolitik) und Erhöhung Volksschulen um 588’000 Fr. (Triage-Stellen) (FKom S. 24, 35, 62, 68–69). Neu Ziffer 5: Kenntnisnahme der Änderungen der Investitionsübersichtsliste (FKom S. 68). Innerhalb des FKom-Berichts weicht die Aufteilung ab: FKom S. 35 nennt 588’000 Fr. Personal- plus 19’000 Fr. Sachaufwand, Anhang I (FKom S. 69) 569’000 Fr. plus 19’000 Fr.; die Gesamtsumme von 443’000 Fr. (FKom S. 62) passt zu Anhang I.
+**Einordnung FKom:** Die FKom beantragt ein Gesamtergebnis von 42’721’588 Fr. (–443’000 Fr.): Kürzung Staatskanzlei um 145’000 Fr. (Gaststaatpolitik) und Erhöhung Volksschulen um 588’000 Fr. (Triage-Stellen) (FKom-Bericht S. 24, 35, 62, 68–69). Neu Ziffer 5: Kenntnisnahme der Änderungen der Investitionsübersichtsliste (FKom-Bericht S. 68). Innerhalb des FKom-Berichts weicht die Aufteilung ab: FKom-Bericht S. 35 nennt 588’000 Fr. Personal- plus 19’000 Fr. Sachaufwand, Anhang I (FKom-Bericht S. 69) 569’000 Fr. plus 19’000 Fr.; die Gesamtsumme von 443’000 Fr. (FKom-Bericht S. 62) passt zu Anhang I.
 
 ## 4. Kennzahlen im Überblick (BB S. 11)
 
@@ -72,15 +72,15 @@ Summen nachgerechnet (eigene Berechnung): –257’220’850 + 300’385’438 =
 **Vorzeichen (geprüft):**
 
 - Aufwand negativ, Ertrag positiv. In der Spalte «Abweichung» bedeutet ein positiver Wert eine Verbesserung für den Haushalt.
-- Zeile «Nettoschulden» (BB S. 11, BB S. 32): positiv = Nettovermögen, negativ = Nettoschulden. Die FKom bezeichnet dieselbe Zeile als «Nettovermögen» (FKom S. 7). Die Grafik BB S. 30 und die Zeile Nettoschuldenquote verwenden das umgekehrte Vorzeichen (positiv = Nettoschulden). Der Text BB S. 30 bestätigt: Nettovermögen seit 2021, ab 2026 wieder Nettoschulden.
-- In den Balkentabellen «Abweichungen» (BB S. 16, 20, 21) bedeutet **+ entlastend, – belastend**. Die Spaltenköpfe «belastend / entlastend» stehen optisch über den Zahlen der jeweils anderen Seite; die Zuordnung ergibt sich aus den Balken und dem Text (BB S. 17–21) und wird durch die FKom bestätigt (FKom S. 9: «Grösste Zunahmen ZBE» mit negativen Werten).
+- Zeile «Nettoschulden» (BB S. 11, BB S. 32): positiv = Nettovermögen, negativ = Nettoschulden. Die FKom bezeichnet dieselbe Zeile als «Nettovermögen» (FKom-Bericht S. 7). Die Grafik BB S. 30 und die Zeile Nettoschuldenquote verwenden das umgekehrte Vorzeichen (positiv = Nettoschulden). Der Text BB S. 30 bestätigt: Nettovermögen seit 2021, ab 2026 wieder Nettoschulden.
+- In den Balkentabellen «Abweichungen» (BB S. 16, 20, 21) bedeutet **+ entlastend, – belastend**. Die Spaltenköpfe «belastend / entlastend» stehen optisch über den Zahlen der jeweils anderen Seite; die Zuordnung ergibt sich aus den Balken und dem Text (BB S. 17–21) und wird durch die FKom bestätigt (FKom-Bericht S. 9: «Grösste Zunahmen ZBE» mit negativen Werten).
 - Die Nettoschuldenquote ist in **Promille** angegeben (Tabelle BB S. 11, Grafik und Text BB S. 30, Tabelle BB S. 32, visuell geprüft). `pdftotext` gibt das Zeichen als «%» aus.
 
 **Begriffe, soweit der Bericht sie erklärt:**
 
 - **ZBE:** für die Dienststellen verbindliche Budgetvorgabe und «für die Steuerung des Haushaltsgleichgewichts massgebende Grösse» (BB S. 15, 31). Der Finanzplan-Pfad des ZBE ist der «Zielpfad des Regierungsrats», sein Wachstum beruht auf Potentialwachstum und Teuerung (BB S. 33).
 - **NZBE:** u. a. allgemeine Steuererträge und Transfers vom und an den Bund (BB S. 15); alle anderen Positionen (BB S. 31).
-- **Nettoschulden, Nettoschuldenquote:** in BB S. 1–37 nicht definiert. FKom S. 14: Nettoschulden = Bruttoschulden abzüglich Finanzvermögen; Quote = Nettoschulden im Verhältnis zum BIP der Schweiz; Höchstwert gemäss Schuldenbremse 6.5 ‰.
+- **Nettoschulden, Nettoschuldenquote:** in BB S. 1–37 nicht definiert. FKom-Bericht S. 14: Nettoschulden = Bruttoschulden abzüglich Finanzvermögen; Quote = Nettoschulden im Verhältnis zum BIP der Schweiz; Höchstwert gemäss Schuldenbremse 6.5 ‰.
 - **Selbstfinanzierung, Finanzierungssaldo, Selbstfinanzierungsgrad:** im Text nicht definiert. Nachgerechnet an BB S. 32 (eigene Berechnung): Selbstfinanzierung = Gesamtergebnis + Abschreibungen/Wertberichtigungen (43.2 + 256.6 = 299.8, ausgewiesen 299.7); Finanzierungssaldo = Selbstfinanzierung + Saldo Investitionsrechnung (299.7 – 513.2 = –213.5); Selbstfinanzierungsgrad = Selbstfinanzierung / Saldo Investitionsrechnung (299.7 / 513.2 = 58.4 %). Die Veränderung der Nettoschulden entspricht in allen Jahren dem Finanzierungssaldo.
 - **Schuldenbremse:** im ganzen BB nur auf BB S. 30 erwähnt (Textsuche), nur mit dem Grenzwert 6.5 ‰.
 
@@ -148,7 +148,7 @@ Summe der Einzelpositionen nachgerechnet: –112.7 (Rundung; ausgewiesen –112.
 
 **Einordnung Gewinnsteuern (eigene Berechnung):**
 
-- **Revision und Ergänzungssteuer nicht saldieren:** Der Mehrertrag aus der Steuergesetzrevision (461 bzw. 462; BB S. 20, 298, 315) und der Rückgang der Ergänzungssteuer um 374.3 gegenüber B26 (BB S. 20) ergeben **nicht** den Betrag, den der Kanton dank der Revision mehr erhält als mit der Ergänzungssteuer allein. Der Rückgang ist eine Veränderung gegenüber dem Budget 2026. Für den Vergleich mit einer reinen Ergänzungssteuer liegt in den gelesenen Stellen nur eine Schätzung von 2024 vor: rund 55 pro Jahr (Ratschlag, RS S. 51/64; eigene Addition: 20 + 35). Eine frühere Fassung dieser Analyse hatte die Differenz von 86.7 falsch gedeutet.
+- **Revision und Ergänzungssteuer nicht saldieren:** Der Mehrertrag aus der Steuergesetzrevision (461 bzw. 462; BB S. 20, 298, 315) und der Rückgang der Ergänzungssteuer um 374.3 gegenüber B26 (BB S. 20) ergeben **nicht** den Betrag, den der Kanton dank der Revision mehr erhält als mit der Ergänzungssteuer allein. Der Rückgang ist eine Veränderung gegenüber dem Budget 2026. Für den Vergleich mit einer reinen Ergänzungssteuer liegt in den gelesenen Stellen nur eine Schätzung von 2024 vor: rund 55 pro Jahr (Ratschlag, SP-RS S. 51/64; eigene Addition: 20 + 35). Eine frühere Fassung dieser Analyse hatte die Differenz von 86.7 falsch gedeutet.
 - Direkte Steuern juristische Personen plus Anteil Ergänzungssteuer (BB S. 32): B26 777.5 + 400.0 = 1’177.5; B27 1’437.9 + 25.7 = 1’463.6; Differenz **+286.1**, davon 100 Einmaleffekt (BB S. 20).
 - Anteil direkte Steuern juristische Personen am nicht zweckgebundenen Fiskalertrag (BB S. 32): R2025 28.3 %, B26 24.2 %, B27 37.6 % (884.2/3’127.5; 777.5/3’217.9; 1’437.9/3’829.0). Der Anstieg 2027 ist teilweise eine Verschiebung aus der Ergänzungssteuer, die als Transferertrag verbucht wird.
 - Worin der Einmaleffekt von 100 Mio. Fr. besteht: Dazu steht nichts in BB S. 1–37 (auch nicht in BB S. 298 und 315, ausserhalb BB S. 1–37 nachgeschlagen).
@@ -161,8 +161,8 @@ Höherer Liegenschaftenertrag Finanzvermögen +14.2 (Portfoliozuwachs), tieferer
 
 | Effekt | Betrag | Fundstelle |
 |---|---|---|
-| Fondsäufnung Standortpaket | 500 (B26: 400; R2025: 300); gesetzlich min. 150, max. 500 pro Jahr | BB S. 12, 15, 20, 32 |
-| Auszahlung Fondsmittel | erhöht den Aufwand um weitere 100 gegenüber B26 | BB S. 15 |
+| Äufnung des Fonds für Innovation und des Fonds für Gesellschaft und Umwelt | 500 (B26: 400; R2025: 300); gesetzlich min. 150, max. 500 pro Jahr | BB S. 12, 15, 20, 32 |
+| Auszahlung aus diesen beiden | erhöht den Aufwand um weitere 100 gegenüber B26 | BB S. 15 |
 | Einmaleffekt Gewinnsteuern | 100 | BB S. 20 |
 | Anpassungen an R2025 | Einkommenssteuern –43.9, Kapitalsteuern –21.6, Gewinnsteuern +120 (zusammen mit Gewinnentwicklung) | BB S. 20 |
 | Verkauf BPG | Betriebsbeitrag 1.0 fällt weg | BB S. 17 |
@@ -174,14 +174,14 @@ Das Budget 2027 enthält drei Buchungen in ähnlicher Höhe. Die Stellen auf BB 
 
 | Buchung | B 2026 | B 2027 | Fundstelle |
 |---|---|---|---|
-| Äufnung der Fonds: Aufwand, nicht zweckgebunden | -400 | -500 | BB S. 15, 32, 296 |
+| Äufnung des Fonds für Innovation und des Fonds für Gesellschaft und Umwelt: Aufwand, nicht zweckgebunden | -400 | -500 | BB S. 15, 32, 296 |
 | Förderbeiträge beim AWA: im gesamten Transferaufwand des AWA enthalten (zweckgebunden) | -426.5 (Total) | -527.8 (Total) | BB S. 242, 313 |
-| Refinanzierung aus den Fonds: in den Verschiedenen Erträgen des AWA enthalten | +400.5 (Total) | +501.6 (Total) | BB S. 242, 243, 316 |
+| Refinanzierung aus dem Fonds für Innovation und dem Fonds für Gesellschaft und Umwelt: in den Verschiedenen Erträgen des AWA enthalten | +400.5 (Total) | +501.6 (Total) | BB S. 242, 243, 316 |
 
 - Eigene Folgerung aus diesen Tabellen: Förderbeiträge und Refinanzierung heben sich weitgehend auf. Der Äufnung steht bei der Finanzverwaltung Allgemein kein entsprechender Ertrag gegenüber (Verschiedene Erträge dort total 1.1; BB S. 296). Netto belastet damit **eine** Buchung in Höhe der Äufnung das Gesamtergebnis. Dazu passt BB S. 15: Aufwand und Ertrag steigen fondsbedingt «saldoneutral», die Äufnung wird «erfolgswirksam» verbucht.
-- **Abweichende Formulierung:** FKom S. 13 schreibt, die Äufnung werde durch höhere Verschiedene Erträge «saldoneutral kompensiert». BB S. 316 bezeichnet den Ertrag als Refinanzierung der Förderbeiträge und als Buchung, «um den Fonds auszugleichen». FKom S. 16 schreibt, die Buchungen erhöhten den Betriebsaufwand erheblich, «ohne dass daraus im gleichen Umfang eine zusätzliche Belastung des Gesamtergebnisses entsteht». Eine Bestätigung der obigen Folgerung durch die Verwaltung liegt nicht vor (Frage 1).
-- **Stützung durch den Ratschlag von 2024:** Es sei davon auszugehen, dass der Fonds im Fremdkapital zu führen ist; dann belaste die Äufnung die Erfolgsrechnung, die Verwendung der Mittel nicht (Ratschlag, RS S. 32/64). Vorbehalt: Das ist als Annahme formuliert und betraf noch einen einzigen Fonds.
-- **Nachtrag aus dem Jahresbericht 2025:** Beide Fonds werden im Fremdkapital geführt (Jahresbericht 2025, JB S. 384 und 387). Ende 2025 standen darin 240.0 und 60.0, ohne Auszahlungen im Jahr 2025 (JB S. 387). Siehe [Fondsverzeichnis](../grundlagen/fonds.md) und [OECD-Mehreinnahmen und Fonds des Basler Standortpakets](oecd-mehreinnahmen-standortfonds.md).
+- **Abweichende Formulierung:** FKom-Bericht S. 13 schreibt, die Äufnung werde durch höhere Verschiedene Erträge «saldoneutral kompensiert». BB S. 316 bezeichnet den Ertrag als Refinanzierung der Förderbeiträge und als Buchung, «um den Fonds auszugleichen» (Wortlaut des BB). FKom-Bericht S. 16 schreibt, die Buchungen erhöhten den Betriebsaufwand erheblich, «ohne dass daraus im gleichen Umfang eine zusätzliche Belastung des Gesamtergebnisses entsteht». Eine Bestätigung der obigen Folgerung durch die Verwaltung liegt nicht vor (Frage 1).
+- **Stützung durch den Ratschlag von 2024:** Es sei davon auszugehen, dass der (damals einzige vorgeschlagene) Fonds Innovation-Gesellschaft-Umwelt im Fremdkapital zu führen ist; dann belaste die Äufnung die Erfolgsrechnung, die Verwendung der Mittel nicht (Ratschlag, SP-RS S. 32/64). Vorbehalt: Das ist als Annahme formuliert und betraf noch einen einzigen Fonds.
+- **Nachtrag aus dem Jahresbericht 2025:** Fonds für Innovation und Fonds für Gesellschaft und Umwelt werden im Fremdkapital geführt (Jahresbericht 2025, JB S. 384 und 387). Ende 2025 standen darin 240.0 und 60.0, ohne Auszahlungen im Jahr 2025 (JB S. 387). Siehe [Fondsverzeichnis](../grundlagen/fonds.md) und [OECD-Mehreinnahmen und Fonds des Basler Standortpakets](oecd-mehreinnahmen-standortpaket.md).
 
 ## 6. Investitionen (BB S. 14, 22, 28, 34)
 
@@ -217,7 +217,7 @@ Quellen: BB S. 32 (Vorzeichen der Nettoschulden zur Lesbarkeit umgekehrt, vgl. A
 
 Zur Einordnung, aus den Grafiken BB S. 29–30: Finanzierungssaldo positiv 2013–2015 und 2017–2023, negativ seit 2024. Nettoschulden 2012: 2’051, 2018: 1’726; Nettoschuldenquote 2012: 3.5 ‰.
 
-- Der BB begründet die negativen Finanzierungssaldi mit den Investitionen (BB S. 29). Rechnerisch geht auch das Gesamtergebnis und damit die Fondsäufnung in die Selbstfinanzierung ein (Abschnitt 4).
+- Der BB begründet die negativen Finanzierungssaldi mit den Investitionen (BB S. 29). Rechnerisch geht auch das Gesamtergebnis und damit die Äufnung des Fonds für Innovation und des Fonds für Gesellschaft und Umwelt in die Selbstfinanzierung ein (Abschnitt 4).
 - Wie vielen Franken der Abstand zum Grenzwert von 6.5 ‰ entspricht, lässt sich aus BB S. 1–37 nicht berechnen: Das BIP der Schweiz ist dort nicht angegeben.
 
 ## 8. Annahmen zur Wirtschaft (BB S. 11, 24–26, 33)
@@ -233,7 +233,7 @@ Zur Einordnung, aus den Grafiken BB S. 29–30: Finanzierungssaldo positiv 2013�
 
 - Steuer- und Bundessteuerwachstum 2028–2030 begründet der BB mit «Wirtschafts- und Bevölkerungswachstum» (BB S. 33, Fussnoten 3–5).
 - Risiken laut BB (BB S. 26): Nahost-Konflikte, Energie und Transportwege, US-Zölle, Finanzmärkte, globale Staatsverschuldung, Aufwertungsdruck auf den Franken. Bezifferte Szenarien oder Bandbreiten: Dazu steht nichts in BB S. 1–37 (Textsuche «Szenari», «Sensitiv», «Bandbreite»).
-- **Widersprüche innerhalb des BB:** BIP-Wachstum Basel-Stadt 2025: 3.6 % (BB S. 11) gegenüber 4.3 % (BB S. 24); 2026: 3.6 % (BB S. 11, Spalte «Budget») gegenüber 2.8 % (BB S. 24). Teuerung 2027: 0.6 % (BB S. 11, 33) gegenüber 0.7 % SECO (BB S. 25); hier handelt es sich um unterschiedliche Grössen (Planungsannahme gegenüber Jahresdurchschnitt). Laut FKom ist für den Teuerungsausgleich der Basler Index Ende November massgebend (FKom S. 62). Der BB weist selbst darauf hin, dass BIP-Zahlen revidiert werden (BB S. 24).
+- **Widersprüche innerhalb des BB:** BIP-Wachstum Basel-Stadt 2025: 3.6 % (BB S. 11) gegenüber 4.3 % (BB S. 24); 2026: 3.6 % (BB S. 11, Spalte «Budget») gegenüber 2.8 % (BB S. 24). Teuerung 2027: 0.6 % (BB S. 11, 33) gegenüber 0.7 % SECO (BB S. 25); hier handelt es sich um unterschiedliche Grössen (Planungsannahme gegenüber Jahresdurchschnitt). Laut FKom ist für den Teuerungsausgleich der Basler Index Ende November massgebend (FKom-Bericht S. 62). Der BB weist selbst darauf hin, dass BIP-Zahlen revidiert werden (BB S. 24).
 
 ## 9. Finanzplan 2028–2030 (BB S. 27–34)
 
@@ -260,7 +260,7 @@ Quelle: BB S. 32. Annahmen und Erläuterungen (BB S. 33):
 - Gegenüber dem Finanzplan im Budgetbericht 2026 «verändern sich die Gesamtergebnisse der Jahre 2028 und 2029 kaum» (BB S. 31). Die früheren Werte nennt der BB nicht.
 - Defizite im Verhältnis zum Betriebsaufwand (eigene Berechnung, BB S. 33): 2028: 67.7 / 6’178.0 = 1.1 %; 2030: 98.2 / 6’481.1 = 1.5 %.
 
-**Kleine Abweichungen:** «Defizite von mindestens 70 Mio. Franken» (BB S. 23, ebenso FKom S. 16) gegenüber –67.7 für 2028 (BB S. 32) bzw. «-68» (BB S. 27). Fiskalertrag 2027: 3’829.0 (BB S. 32, nur nicht zweckgebunden) gegenüber 3’845.0 (BB S. 33, HRM2 gesamt); die Differenz von 16.0 wird in BB S. 1–37 nicht aufgeschlüsselt.
+**Kleine Abweichungen:** «Defizite von mindestens 70 Mio. Franken» (BB S. 23, ebenso FKom-Bericht S. 16) gegenüber –67.7 für 2028 (BB S. 32) bzw. «-68» (BB S. 27). Fiskalertrag 2027: 3’829.0 (BB S. 32, nur nicht zweckgebunden) gegenüber 3’845.0 (BB S. 33, HRM2 gesamt); die Differenz von 16.0 wird in BB S. 1–37 nicht aufgeschlüsselt.
 
 ## 10. Legislaturplanung (BB S. 35–37)
 
@@ -278,44 +278,44 @@ Eigene Einschätzung. Die Fakten stehen mit Belegstelle in den Abschnitten 3–1
 
 ### 11.1 Standortpaket am Maximum, während Defizite angekündigt werden
 
-- **Befund:** Äufnung 500 Mio. Fr. 2027 und in jedem Planjahr, gesetzlich zulässig 150–500 (BB S. 12, 32). Den jährlichen Betrag legt der Regierungsrat fest (FKom S. 54). Aufteilung 80 % Innovation, 20 % Gesellschaft und Umwelt (FKom S. 54). 2025 gingen 91.1 % des Fördervolumens an Unternehmen mit mehr als 250 Mitarbeitenden (FKom S. 55). Im Fonds Gesellschaft und Umwelt blieben laut FKom Ende 2025 53.25 Mio. Fr. (FKom S. 55); der Jahresbericht 2025 weist 60.0 aus, dazu 6.3 verbindliche Zusicherungen (JB S. 387, Widerspruch). Das Budget für die freiwillige Elternzeit sinkt von 35.1 auf 15.0 Mio. Fr. (FKom S. 55).
+- **Befund:** Äufnung 500 Mio. Fr. 2027 und in jedem Planjahr, gesetzlich zulässig 150–500 (BB S. 12, 32). Den jährlichen Betrag legt der Regierungsrat fest (FKom-Bericht S. 54). Aufteilung 80 % Innovation, 20 % Gesellschaft und Umwelt (FKom-Bericht S. 54). 2025 gingen 91.1 % des Fördervolumens an Unternehmen mit mehr als 250 Mitarbeitenden (FKom-Bericht S. 55). Zum Fonds für Gesellschaft und Umwelt nennt der Bericht der Finanzkommission 6.25 Mio. Fr. «entnommen» und 53.25 Mio. Fr. verblieben (FKom-Bericht S. 55). Geklärt: 6.25 wurden 2025 bewilligt und erst 2026 ausbezahlt; der Bestand Ende 2025 betrug 60.0 (JB S. 387), nach der Bewilligung blieben 53.75 ([Fondsverzeichnis](../grundlagen/fonds.md), Abschnitt 4.2). Für die Förderperiode 2026 nennt die [Medienmitteilung vom 24.11.2026](https://www.bs.ch/medienmitteilungen/2026-regierungsrat-bewilligt-ausgaben-fuer-das-basler-standortpaket-2026) einen Saldo von 109.8 im Fonds für Gesellschaft und Umwelt; 77.3 % der Fördermittel entfallen auf Unternehmen mit mindestens 2’500 Mitarbeitenden. Das Budget für die freiwillige Elternzeit sinkt von 35.1 auf 15.0 Mio. Fr. (FKom-Bericht S. 55).
 - **Eigene Berechnung:** Bei einer Äufnung von 150 statt 500 und **sonst unveränderten Buchungen** wäre das Gesamtergebnis um 350 höher: B27 393.2; FP 2028 282.3, 2029 277.5, 2030 251.8 (Buchungslogik: Abschnitt 5.4).
-- **Wesentliche Einschränkung:** Die Refinanzierung der Förderbeiträge aus den Fonds ist 2027 in ähnlicher Höhe budgetiert wie die Äufnung (Abschnitt 5.4). Bei einer Äufnung von 150 und unveränderten Förderbeiträgen würde den Fonds weniger zufliessen als abfliesst. Ob Fondsbestände das über mehrere Jahre decken könnten, ist offen: Ende 2025 betrugen die Bestände 240.0 (Innovation) und 60.0 (Gesellschaft und Umwelt), bei verbindlichen Zusicherungen von 239.9 und 6.3 (JB S. 387). Eine Planung der Bestände wurde nicht gefunden. Die Rechnung ist deshalb **kein** frei verfügbarer Spielraum von 350 pro Jahr.
+- **Wesentliche Einschränkung:** Die Refinanzierung der Förderbeiträge aus dem Fonds für Innovation und dem Fonds für Gesellschaft und Umwelt ist 2027 in ähnlicher Höhe budgetiert wie die Äufnung (Abschnitt 5.4). Bei einer Äufnung von 150 und unveränderten Förderbeiträgen würde diesen beiden zusammen weniger zufliessen als abfliesst. Ob ihre Bestände das über mehrere Jahre decken könnten, ist offen: Ende 2025 betrugen die Bestände 240.0 (Innovation) und 60.0 (Gesellschaft und Umwelt), bei verbindlichen Zusicherungen von 239.9 und 6.3 (JB S. 387). Eine Planung der Bestände wurde nicht gefunden. Die Rechnung ist deshalb **kein** frei verfügbarer Spielraum von 350 pro Jahr.
 - **Kritik/Frage:** Der Regierungsrat schreibt, schwankende Steuererträge und wachsende Aufgaben erforderten eine sorgfältige Priorisierung (BB S. 7). Warum plant er bei angekündigten Defiziten jedes Jahr den Höchstbetrag ein, und nach welchen Kriterien legt er ihn fest?
-- **Gegenargument:** Das Standortpaket wurde vom Stimmvolk beschlossen (FKom S. 16). Die FKom hält das Paket für bedeutend für die Wettbewerbsfähigkeit nach der OECD-Mindestbesteuerung und für die Steuererträge der juristischen Personen, «ohne die der Kanton ein deutliches Defizit ausweisen würde» (FKom S. 55). Im Bereich Innovation überstieg die Nachfrage 2025 die Mittel (FKom S. 54).
-- **Belastbarkeit:** Budgetzahlen belegt. Die Buchungslogik ist eine eigene Folgerung (Abschnitt 5.4). Die 350 sind als Antragsgrundlage ohne Klärung von Förderbeiträgen und Fondsbeständen nicht belastbar. Ob und wie stark tiefere Fondsbeiträge die Steuererträge beeinflussen würden: Dazu steht nichts in den Quellen.
+- **Gegenargument:** Das Standortpaket wurde vom Stimmvolk beschlossen (FKom-Bericht S. 16). Die FKom hält das Paket für bedeutend für die Wettbewerbsfähigkeit nach der OECD-Mindestbesteuerung und für die Steuererträge der juristischen Personen, «ohne die der Kanton ein deutliches Defizit ausweisen würde» (FKom-Bericht S. 55). Im Bereich Innovation überstieg die Nachfrage 2025 die Mittel (FKom-Bericht S. 54).
+- **Belastbarkeit:** Budgetzahlen belegt. Die Buchungslogik ist eine eigene Folgerung (Abschnitt 5.4). Die 350 sind als Antragsgrundlage ohne Klärung von Förderbeiträgen und Beständen dieser beiden nicht belastbar. Ob und wie stark tiefere Förderbeiträge die Steuererträge beeinflussen würden: Dazu steht nichts in den Quellen.
 
 ### 11.2 «+682 Mio. Gewinnsteuern» ist nicht der Nettomehrertrag
 
 - **Befund:** Gegenüber B26 steigen Gewinnsteuern bzw. direkte Steuern juristischer Personen und Ergänzungssteuer zusammen um rund 286 Mio. Fr., darin ein Einmaleffekt von 100 Mio. Fr. (Abschnitt 5.2). Das ist eine Veränderung gegenüber dem Vorjahresbudget, nicht der Mehrertrag aus der OECD-Mindeststeuer.
 - **Frage:** Wie hoch ist der wiederkehrende Mehrertrag aus der OECD-Umsetzung im Vergleich zum Regime mit Ergänzungssteuer, und wie verhält er sich zu den Fördermitteln des Standortpakets an Unternehmen?
-- **Gegenargument:** Auch die Ergänzungssteuer ist OECD-bedingt. Der Vergleich mit B26 ist nicht derselbe wie ein Vergleich mit einer Situation ohne OECD-Mindeststeuer. Einen direkten Zusammenhang zwischen Steuererhöhung und Standortpaket stellt der BB in BB S. 1–37 nicht her; die FKom tut es (FKom S. 55).
+- **Gegenargument:** Auch die Ergänzungssteuer ist OECD-bedingt. Der Vergleich mit B26 ist nicht derselbe wie ein Vergleich mit einer Situation ohne OECD-Mindeststeuer. Einen direkten Zusammenhang zwischen Steuererhöhung und Standortpaket stellt der BB in BB S. 1–37 nicht her; die FKom tut es (FKom-Bericht S. 55).
 - **Belastbarkeit:** hoch für die Rechnung, mittel für die Deutung.
 
 ### 11.3 «Defizite» und Schuldenbremse im Verhältnis sehen
 
 - **Befund:** Defizite von 1.1–1.5 % des Betriebsaufwands (eigene Berechnung). Nettoschuldenquote 2030 1.1 ‰ bei einem Grenzwert von 6.5 ‰ (BB S. 30). Nettoschulden 2030 (1’050.7) rund halb so hoch wie 2012 (2’051) (BB S. 30, 32). Seit 2005 jedes Jahr ausser 2016 ein Überschuss (BB S. 27). Der Regierungsrat schreibt selbst, die Resultate seien wiederholt besser ausgefallen als erwartet (BB S. 23).
 - **Kritik/Frage:** Rechtfertigen Defizite dieser Grössenordnung Spardruck, z. B. über die GAP (Abschnitt 11.6)?
-- **Gegenargument:** Der Selbstfinanzierungsgrad liegt in den Planjahren bei rund 40 % (BB S. 32), die Bruttoschulden steigen auf über 5.9 Mrd. Fr. (BB S. 31), der Zinsaufwand steigt bis 2030 auf rund das 2.5-Fache (24.3 → 60.3; BB S. 32; eigene Berechnung). Die Volatilität der Unternehmenssteuern ist real (BB S. 23; FKom S. 16).
+- **Gegenargument:** Der Selbstfinanzierungsgrad liegt in den Planjahren bei rund 40 % (BB S. 32), die Bruttoschulden steigen auf über 5.9 Mrd. Fr. (BB S. 31), der Zinsaufwand steigt bis 2030 auf rund das 2.5-Fache (24.3 → 60.3; BB S. 32; eigene Berechnung). Die Volatilität der Unternehmenssteuern ist real (BB S. 23; FKom-Bericht S. 16).
 - **Belastbarkeit:** Die Aussage «wiederholt besser als erwartet» ist in BB S. 1–37 nicht mit früheren Budgetwerten belegt (nur R2025 11.9 gegenüber B26 0.6, also nicht dasselbe Jahr). Für einen Budget-Rechnung-Vergleich braucht es frühere Budgetberichte; diese gehören nicht zu den freigegebenen Quellen.
 
 ### 11.4 Entlastungen im Sozialbereich
 
 - **Befund:** Prämienverbilligung –4.5, weil die Ausgaben 2024 → 2025 zurückgingen; Ergänzungsleistungen –1.0 wegen sinkender Bezügerzahlen; Behindertenhilfe –2.0, weil «nicht alle Projekte der bikantonalen Bedarfsplanung BS/BL ... wie geplant umgesetzt werden können» (BB S. 17). Gleichzeitig nennt der BB bei der Sozialhilfe Teuerungseffekte bei «Krankenkassenprämie, Wohnkosten, Grundbedarf» (BB S. 17).
 - **Fragen:** Warum sanken die Ausgaben für Prämienverbilligung 2025: weniger Berechtigte, weniger Bezug oder geänderte Regeln? Welche Projekte der Behindertenhilfe verzögern sich, und was bedeutet das für die Betroffenen? Dazu steht nichts in BB S. 1–37.
-- **Gegenargument:** Es handelt sich um technische Anpassungen an Ist-Werte, nicht um ausgewiesene Leistungskürzungen. Mehrausgaben gibt es u. a. bei Sozialhilfe (+10.6), Tagesstrukturen (+3.7), Spitex (+2.2), integrativer Schule (+2.2) und «1% gegen globale Armut» (+3.4) (BB S. 16). Im Asylbereich nimmt der Kanton laut FKom trotz wegfallender Bundesbeiträge keine Einsparungen bei Unterbringung und Betreuung vor (FKom S. 53).
+- **Gegenargument:** Es handelt sich um technische Anpassungen an Ist-Werte, nicht um ausgewiesene Leistungskürzungen. Mehrausgaben gibt es u. a. bei Sozialhilfe (+10.6), Tagesstrukturen (+3.7), Spitex (+2.2), integrativer Schule (+2.2) und «1% gegen globale Armut» (+3.4) (BB S. 16). Im Asylbereich nimmt der Kanton laut FKom trotz wegfallender Bundesbeiträge keine Einsparungen bei Unterbringung und Betreuung vor (FKom-Bericht S. 53).
 - **Belastbarkeit:** mittel. Als Frage formulieren, nicht als Vorwurf.
 
 ### 11.5 Planungsprioritäten ohne Preisschild; Klimaschutz ohne Beträge
 
-- **Befund:** Die Prioritäten nennen keine Beträge (BB S. 13); laut FKom lassen sie keine direkten Rückschlüsse auf die Mittel zu (FKom S. 21). Beim Klimaschutz lassen sich die Ressourcen nicht den Massnahmen zuordnen (FKom S. 23). Für verzögerte Massnahmen sind «überwiegend nicht» zusätzliche Ressourcen vorgesehen (FKom S. 24). Die Liste der Prioritäten enthält keinen eigenen Punkt zu Armut oder sozialer Sicherheit, obwohl das Vorwort sagt: «Das Budget 2027 stärkt Bildung, Integration und soziale Sicherheit.» (BB S. 7)
+- **Befund:** Die Prioritäten nennen keine Beträge (BB S. 13); laut FKom lassen sie keine direkten Rückschlüsse auf die Mittel zu (FKom-Bericht S. 21). Beim Klimaschutz lassen sich die Ressourcen nicht den Massnahmen zuordnen (FKom-Bericht S. 23). Für verzögerte Massnahmen sind «überwiegend nicht» zusätzliche Ressourcen vorgesehen (FKom-Bericht S. 24). Die Liste der Prioritäten enthält keinen eigenen Punkt zu Armut oder sozialer Sicherheit, obwohl das Vorwort sagt: «Das Budget 2027 stärkt Bildung, Integration und soziale Sicherheit.» (BB S. 7)
 - **Frage:** Welche Mittel stehen 2027 für die Priorität Klimaschutz zur Verfügung, und welche Verschiebung gegenüber 2026 bewirken die Prioritäten insgesamt?
-- **Gegenargument:** Die Liste ist ausdrücklich nicht abschliessend («unter anderem», BB S. 13). Kindes- und Erwachsenenschutz ist enthalten. Viele Klimamassnahmen laufen über bestehende Aufgaben (FKom S. 23).
+- **Gegenargument:** Die Liste ist ausdrücklich nicht abschliessend («unter anderem», BB S. 13). Kindes- und Erwachsenenschutz ist enthalten. Viele Klimamassnahmen laufen über bestehende Aufgaben (FKom-Bericht S. 23).
 - **Belastbarkeit:** hoch für die fehlende Bezifferung. Die Aussage «keine soziale Priorität» gilt nur für die genannte Liste.
 
 ### 11.6 Generelle Aufgabenüberprüfung fehlt im allgemeinen Teil
 
-- **Befund:** Ausserhalb BB S. 1–37: Die Departemente überprüfen 2027 ihre Leistungen und erarbeiten Massnahmen (BB S. 158, 165). Die FKom erwähnt ein «Entlastungsziel» (FKom S. 34). In BB S. 1–37 kommen «GAP» und «Aufgabenüberprüfung» nicht vor (Textsuche).
+- **Befund:** Ausserhalb BB S. 1–37: Die Departemente überprüfen 2027 ihre Leistungen und erarbeiten Massnahmen (BB S. 158, 165). Die FKom erwähnt ein «Entlastungsziel» (FKom-Bericht S. 34). In BB S. 1–37 kommen «GAP» und «Aufgabenüberprüfung» nicht vor (Textsuche).
 - **Frage:** Gibt es ein beziffertes Entlastungsziel, und ist es im Finanzplan 2028–2030 enthalten?
 - **Belastbarkeit:** Nur die Existenz der GAP ist belegt. Zu Umfang und Art der Massnahmen steht nichts in den Quellen.
 
@@ -323,18 +323,18 @@ Eigene Einschätzung. Die Fakten stehen mit Belegstelle in den Abschnitten 3–1
 
 - **«Der Überschuss sollte rückverteilt werden»** (PF S. 5): Bei 43.2 Mio. Fr. Überschuss und Defiziten ab 2028 ist das ohne Gegenfinanzierung schwach begründet.
 - **Behauptung «Steuer-Reduktionspakete»** (PF S. 13): Dazu steht nichts in BB S. 1–37 (Textsuche «Steuersenk», «Steuerreduk»).
-- **Entlastungspaket des Bundes:** Die Mehrbelastung (10.3 Mio. Fr. 2027) ist kein Entscheid des Regierungsrats. Laut FKom steigt der Wegfall der Globalpauschalen bis 2030 auf 14.5 Mio. Fr. (2029/2030 unabhängig vom Entlastungspaket; FKom S. 53). Ob der Finanzplan dies enthält: Dazu steht nichts in BB S. 1–37.
+- **Entlastungspaket des Bundes:** Die Mehrbelastung (10.3 Mio. Fr. 2027) ist kein Entscheid des Regierungsrats. Laut FKom steigt der Wegfall der Globalpauschalen bis 2030 auf 14.5 Mio. Fr. (2029/2030 unabhängig vom Entlastungspaket; FKom-Bericht S. 53). Ob der Finanzplan dies enthält: Dazu steht nichts in BB S. 1–37.
 
 ## 12. Bezüge zur BastA-Plattform (ENTWURF)
 
 Nur belegte Bezüge. Die Seitenzahlen beziehen sich auf die Plattform (ENTWURF). Die Verknüpfungen sind eigene Argumentationsvorschläge, keine beschlossenen BastA-Positionen.
 
-| Plattform (ENTWURF) | Bezug im BB S. 1–37 / FKom |
+| Plattform (ENTWURF) | Bezug im BB S. 1–37 / FKom-Bericht |
 |---|---|
 | «Für die Verwendung der OECD-Steuereinnahmen zur grösseren Umverteilung des Reichtums ...» (PF S. 13) | Gewinnsteuererhöhung wegen OECD (BB S. 12, 20); Gewinnsteuern und Ergänzungssteuer zusammen rund +286 gegenüber B26, davon 100 Einmaleffekt (BB S. 20, 32; eigene Berechnung); Standortpaket 500 (BB S. 12) |
-| Kritik an der «grossmehrheitlich auf die Life Sciences fokussierte[n] Standortpolitik» (PF S. 19) | 80 % der Fondsmittel für Innovation; 91.1 % an Unternehmen mit mehr als 250 Mitarbeitenden (FKom S. 54–55) |
+| Kritik an der «grossmehrheitlich auf die Life Sciences fokussierte[n] Standortpolitik» (PF S. 19) | 80 % der Äufnung des Fonds für Innovation und des Fonds für Gesellschaft und Umwelt für den Fonds für Innovation; 91.1 % an Unternehmen mit mehr als 250 Mitarbeitenden (FKom-Bericht S. 54–55) |
 | Steuerüberschuss an alle Einwohner:innen rückverteilen (PF S. 5) | Überschuss 43.2; Defizite ab 2028 (BB S. 11, 32); siehe 11.7 |
-| Überschüsse des Staatshaushalts «mit Priorität» für Strombedarf und Klimagerechtigkeitsinitiative (PF S. 17) | Priorität Klimaschutz ohne Betrag (BB S. 13); FKom S. 23–24 |
+| Überschüsse des Staatshaushalts «mit Priorität» für Strombedarf und Klimagerechtigkeitsinitiative (PF S. 17) | Priorität Klimaschutz ohne Betrag (BB S. 13); FKom-Bericht S. 23–24 |
 | 1 % des Steueraufkommens für Klima-Anpassung im globalen Süden (PF S. 7) | «1% gegen globale Armut»: +3.4 gegenüber B26, gestaffelt (BB S. 18). Anderer Zweck (Armut statt Klima-Anpassung); Gesamtbetrag nicht in BB S. 1–37 |
 | «Kommunalwohnungen ins Verwaltungsvermögen überführen, um Kostenmiete zu ermöglichen.» (PF S. 8) | Wohnbauprogramm 1000+ führt zu steigenden Liegenschaftserträgen im Finanzvermögen (BB S. 33). Um welche Wohnungsart es sich handelt: Dazu steht nichts in BB S. 1–37 |
 | «Der Asylbereich muss mit mehr Ressourcen ausgestattet werden.» (PF S. 21) | Bundespauschalen Asyl –10.3; Kostensteigerung Asyl +2.6 (BB S. 17) |
@@ -342,7 +342,7 @@ Nur belegte Bezüge. Die Seitenzahlen beziehen sich auf die Plattform (ENTWURF).
 
 ## 13. Offene Fragen
 
-1. Trifft zu, dass die Äufnung der Standortpaket-Fonds (500 Mio. Fr.) das Gesamtergebnis 2027 netto belastet (Abschnitt 5.4)? Wie ist «saldoneutral kompensiert» (FKom S. 13) zu verstehen? Wie hoch sind die Förderbeiträge und die Fondsbestände in den Planjahren? (Die Führung im Fremdkapital ist belegt, JB S. 384 und 387. Der Ratschlag, RS S. 32/64, stützt die Netto-Belastung unter Vorbehalt, siehe Abschnitt 5.4.)
+1. Trifft zu, dass die Äufnung des Fonds für Innovation und des Fonds für Gesellschaft und Umwelt (500 Mio. Fr.) das Gesamtergebnis 2027 netto belastet (Abschnitt 5.4)? Wie ist «saldoneutral kompensiert» (FKom-Bericht S. 13) zu verstehen? Wie hoch sind die Förderbeiträge und die Bestände dieser beiden in den Planjahren? (Die Führung im Fremdkapital ist belegt, JB S. 384 und 387. Der Ratschlag, SP-RS S. 32/64, stützt die Netto-Belastung unter Vorbehalt, siehe Abschnitt 5.4.)
 2. Nach welchen Kriterien legt der Regierungsrat die Äufnung innerhalb von 150–500 Mio. Fr. fest, und warum im Finanzplan jedes Jahr 500?
 3. Was ist der Einmaleffekt von 100 Mio. Fr. bei den Gewinnsteuern?
 4. Wie hoch ist der wiederkehrende Nettomehrertrag aus der OECD-Umsetzung, und wie hängt er mit dem Standortpaket zusammen?
@@ -352,8 +352,8 @@ Nur belegte Bezüge. Die Seitenzahlen beziehen sich auf die Plattform (ENTWURF).
 8. Welche Mittel umfasst die Planungspriorität Klimaschutz 2027?
 9. Gibt es ein beziffertes Entlastungsziel der GAP, und ist es im Finanzplan enthalten?
 10. Welche Zinssätze liegen dem steigenden Zinsaufwand 2028–2030 zugrunde?
-11. Worauf beruhen die unterschiedlichen Angaben zu den Einkommenssteuern (rund 50, BB S. 12; 43.9, BB S. 20; 48, BB S. 27; 47.8, BB S. 298/315; FKom S. 12: direkte Steuern natürliche Personen –45.5) und zur Steuererhöhung (461, BB S. 20; 462, BB S. 298/315 und FKom S. 12)?
-12. Enthält der Finanzplan den steigenden Wegfall der Bundes-Globalpauschalen (FKom S. 53)?
+11. Worauf beruhen die unterschiedlichen Angaben zu den Einkommenssteuern (rund 50, BB S. 12; 43.9, BB S. 20; 48, BB S. 27; 47.8, BB S. 298/315; FKom-Bericht S. 12: direkte Steuern natürliche Personen –45.5) und zur Steuererhöhung (461, BB S. 20; 462, BB S. 298/315 und FKom-Bericht S. 12)?
+12. Enthält der Finanzplan den steigenden Wegfall der Bundes-Globalpauschalen (FKom-Bericht S. 53)?
 
 ## 14. Mögliche Vertiefungen
 
@@ -362,7 +362,7 @@ Aus dem allgemeinen Teil drängen sich folgende Kapitel auf (Seiten gemäss Inha
 | Thema aus dem allgemeinen Teil | Kapitel |
 |---|---|
 | Standortpaket, Fondsauszahlungen | 3.8.2 Amt für Wirtschaft und Arbeit (ab BB S. 241) |
-| Fondsäufnung, NFA, Zinsen | 3.12.1 Finanzverwaltung Allgemein (ab BB S. 296) |
+| Äufnung des Fonds für Innovation und des Fonds für Gesellschaft und Umwelt, NFA, Zinsen | 3.12.1 Finanzverwaltung Allgemein (ab BB S. 296) |
 | Steuerprognosen, Einmaleffekt | 3.12.2 Steuern Steuerverwaltung (ab BB S. 298); 4.3.1 Erläuterungen (ab BB S. 310) |
 | GAP, Finanzsteuerung | 3.5 Finanzdepartement, 3.5.2 Finanzverwaltung (ab BB S. 157, 165) |
 | Prämienverbilligung, Ergänzungsleistungen | 3.8.3 Amt für Sozialbeiträge (ab BB S. 245) |
@@ -380,8 +380,8 @@ Aus dem allgemeinen Teil drängen sich folgende Kapitel auf (Seiten gemäss Inha
 - Text mit `pdftotext -layout` ausgelesen. Visuell geprüft: BB S. 11, 12, 16, 20, 21, 23, 24, 29, 30, 31, 32, 36 (Tabellen, Grafiken, Vorzeichen, Promillezeichen). BB S. 16 und BB S. 20–21 enthalten in der Textextraktion überlagerte Text- und Tabellenebenen; massgebend ist die gerenderte Seite.
 - Grafikwerte (Gesamtergebnis, BIP, Finanzierungssaldo, Nettoschulden, Bruttoschulden) aus den Beschriftungen der gerenderten Seiten abgelesen.
 - **Ausserhalb BB S. 1–37 nachgeschlagen** (nur zur Klärung): BB S. 158, 165 (GAP), BB S. 242, 243, 296, 297, 312, 313, 314, 298, 315, 316 (Standortpaket-Buchungen, Einmaleffekt, Einkommenssteuern). Textsuche im ganzen BB nach «Schuldenbremse», «Einmaleffekt», «Szenari», «Sensitiv».
-- **FKom:** `archive/Bericht_Finanzkommission_Budget_2027.pdf` (identisch mit `archive/Bericht FKom zum Budget 2027.pdf`, per `cmp` geprüft). Gelesen: FKom S. 1–24, 51–55, 62–69; zitiert nach «Seite n/72».
+- **FKom-Bericht:** `archive/Bericht_Finanzkommission_Budget_2027.pdf` (identisch mit `archive/Bericht FKom zum Budget 2027.pdf`, per `cmp` geprüft). Gelesen: FKom-Bericht S. 1–24, 51–55, 62–69; zitiert nach «Seite n/72».
 - **Medienmitteilung** des Regierungsrats vom 10.09.2026 (`archive/`): gelesen. Wortgleich mit BB S. 12–14 und BB S. 23; keine abweichenden Zahlen.
 - **Plattform:** zitierte Stellen am PDF geprüft (PF S. 5, 7, 8, 13, 17, 19, 21).
-- **Nachträglich ergänzt:** Ratschlag, RS S. 32/64 und 51/64 (abgerufen über bs-docs).
+- **Nachträglich ergänzt:** Ratschlag, SP-RS S. 32/64 und 51/64 (abgerufen über bs-docs).
 - Eigene Berechnungen sind als solche gekennzeichnet und nachgerechnet. Keine weiteren Quellen verwendet.

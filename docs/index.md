@@ -10,10 +10,11 @@ Arbeitsdokumente zum Budget 2027.
 
 - [Kürzel und Dokumente](kuerzel.md)
 - [Fonds – Verzeichnis und Abgrenzung](grundlagen/fonds.md)
+- [Förderbeiträge des Basler Standortpakets: Zugang, Berechnung, Verwendung](grundlagen/standortpaket-foerderbeitraege.md)
 - [Analyse der BastA-Wahlplattform (Entwurf)](grundlagen/analyse-wahlplattform-2026.md)
 - [OECD-Mindestbesteuerung und Ergänzungssteuer (Erklärseite)](grundlagen/oecd-ergaenzungssteuer.md)
 
 ## Budget 2027
 
 - [Analyse allgemeiner Teil (BB S. 1–37)](budget-2027/analyse-allgemeiner-teil.md)
-- [OECD-Mehreinnahmen und Fonds des Basler Standortpakets](budget-2027/oecd-mehreinnahmen-standortfonds.md)
+- [OECD-Mehreinnahmen und Fonds des Basler Standortpakets](budget-2027/oecd-mehreinnahmen-standortpaket.md)
