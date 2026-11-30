@@ -348,7 +348,7 @@ Abruf aus der Gesetzessammlung am 29.11.2026. «Nr.» ist die Erlassnummer in de
 
 ## 9. Offene Punkte
 
-Siehe [offene Fragen](../offene-fragen.md), Nr. 42–47. Nr. 41 ist beantwortet.
+Siehe [technische Fragen](../technische-fragen.md), Nr. 42–47. Nr. 41 ist beantwortet.
 
 ## Nicht geprüft
 

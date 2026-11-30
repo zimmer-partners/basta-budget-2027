@@ -78,7 +78,9 @@
 - Kommen schützenswerte Daten hinzu: vor Commit und Push melden und das Vorgehen gemeinsam besprechen.
 
 ## Offene Fragen
-- Offene, interessante Fragen in `docs/offene-fragen.md` führen: fortlaufend nummeriert, mit Status und Aufnahmedatum. Ansatzpunkte klar von Antworten trennen.
+- Offene, interessante Fragen in zwei Listen führen: `docs/politische-fragen.md` (Kern: Prioritäten, Bewertungen, Positionen) und `docs/technische-fragen.md` (Kern: mit Zahlen, Rechtslage oder Auskünften klärbar).
+- Über beide Listen gemeinsam fortlaufend nummerieren, Nummern nie ändern. Mit Status und Aufnahmedatum. Ansatzpunkte klar von Antworten trennen.
+- `docs/kritische-fragen.md` ist die Kurzfassung auf einer Seite; bei Änderungen an den Listen nachführen.
 
 ## Session-Notizen
 - Bittet die Person, «Clear» vorzubereiten, eine Session-Notiz in Markdown unter `sessions/` (im Projektwurzelverzeichnis) anlegen.

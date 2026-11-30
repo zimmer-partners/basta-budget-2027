@@ -88,4 +88,4 @@ Das ist möglich, weil es sich um **verschiedene Ebenen** handelt.
 - Gesellschaftsrechtliche Regeln zu Ausschüttungen.
 - Die OECD-Kommentare selbst, insbesondere zu qualifizierten Steuergutschriften.
 
-Offene Punkte: [offene Fragen](../offene-fragen.md), Nr. 1, 46 und 47.
+Offene Punkte: [technische Fragen](../technische-fragen.md), Nr. 1, 46 und 47.

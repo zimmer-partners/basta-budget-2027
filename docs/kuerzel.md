@@ -95,7 +95,9 @@ Schweizerisches Rechnungslegungsgremium für den öffentlichen Sektor (SRS-CSPCP
 | Dokument | Inhalt |
 |---|---|
 | [Kritische Fragen auf einer Seite](kritische-fragen.md) | Verdichtung der offenen Fragen |
-| [Offene, interessante Fragen](offene-fragen.md) | Laufende Liste |
+| [Politische Fragen](politische-fragen.md) | Laufende Liste offener Fragen |
+| [Technische Fragen](technische-fragen.md) | Laufende Liste offener Fragen |
+| [Offene Fragen](offene-fragen.md) | Wegweiser zu den beiden Listen |
 | [Fonds – Verzeichnis und Abgrenzung](grundlagen/fonds.md) | Grundlagen, Referenz zu allen Fonds |
 | [Förderbeiträge des Basler Standortpakets](grundlagen/standortpaket-foerderbeitraege.md) | Grundlagen: Zugang, Berechnung, Verwendung |
 | [Analyse der BastA-Wahlplattform](grundlagen/analyse-wahlplattform-2026.md) | Grundlagen, zum Entwurf PF |
