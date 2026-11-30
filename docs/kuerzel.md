@@ -38,6 +38,16 @@ Verzeichnis der Kürzel, mit denen in diesem Projekt Dokumente zitiert werden. N
 
 Weitere Erlasse zu einzelnen Fonds stehen im [Fondsverzeichnis](grundlagen/fonds.md), Abschnitt 8. Bundesrecht: [Mindestbesteuerungsverordnung](https://www.fedlex.admin.ch/eli/cc/2023/841/de).
 
+## Rechnungslegung HRM2
+
+Schweizerisches Rechnungslegungsgremium für den öffentlichen Sektor (SRS-CSPCP). Ohne Kürzel, immer ausgeschrieben und mit Link zitiert.
+
+| Dokument | Zugang |
+|---|---|
+| Fachempfehlung 08 «Spezialfinanzierungen und Vorfinanzierungen», Fassung 25.01.2008 | [srs-cspcp.ch](https://www.srs-cspcp.ch/sites/default/files/pages/fe_08_0.pdf) |
+| Auslegung 08B zur Fachempfehlung 08, 15.12.2011 | [srs-cspcp.ch](https://www.srs-cspcp.ch/sites/default/files/pages/auslegung_08b_1.pdf) |
+| Handbuch HRM2, 2. Auflage (Datei mit Datum 01.01.2024) | [srs-cspcp.ch](https://www.srs-cspcp.ch/sites/default/files/pages/2024-01-01-handbuch-hrm2-2.-auflage_7.pdf) |
+
 ## Rechnung
 
 | Kürzel | Dokument | Seitenangabe | Ablage / Zugang |

@@ -39,6 +39,8 @@ Die Zuordnung zu Eigen- und Fremdkapital stammt aus JB S. 384 und 387, die Zweck
 | **12.3 Mio. Fr.** | beschlossene zweite Tranche 2027, an eine Bedingung geknüpft | **Standortförderungsfonds** | IF-GRB S. 1/2 |
 | **67.3 Mio. Fr.** | im Jahr 2023 **geplante Kosten** der neun Programme der Innovationsförderung für 2023–2030, keine Äufnung | Ausgaben des **Standortförderungsfonds** | IF-RS S. 38/65 |
 
+**Kein Geld aus dem Standortförderungsfonds:** Der Fonds für Innovation und der Fonds für Gesellschaft und Umwelt sind weder Teile noch Ableger des Standortförderungsfonds. Sie stehen nur im selben Gesetz. Der SP-RS sah 2024 die Finanzierung aus allgemeinen Steuereinnahmen vor, damals noch für einen einzigen Fonds (SP-RS S. 31/64). Ihre Äufnung ist bei der Finanzverwaltung gebucht (BB S. 296). 2025 wurden sie mit zusammen 300 Mio. Fr. geäufnet, während der Standortförderungsfonds zu Jahresbeginn 40.6 Mio. Fr. enthielt und 6.4 Mio. Fr. verwendete (JB S. 387).
+
 ## 2. Verwechslungsgefahr: Begriffe
 
 | Begriff | Was gemeint ist | Fundstelle |
@@ -201,7 +203,7 @@ Vereinfacht: Geld in einem Fonds im Fremdkapital gilt in der Bilanz als **Verpfl
 | Vorgang | Fonds für Innovation und Fonds für Gesellschaft und Umwelt (Fremdkapital) | Standortförderungsfonds (Eigenkapital) |
 |---|---|---|
 | Äufnung | Aufwand, der das Gesamtergebnis belastet (BB S. 15, 296; SP-RS S. 32/64) | Die ordentlichen 2 Mio. Fr. werden innerhalb des Eigenkapitals aus den kumulierten Ergebnissen der Vorjahre umgebucht (JB S. 338) |
-| Auszahlung | Aufwand, dem ein gleich grosser Ertrag aus dem jeweiligen dieser beiden gegenübersteht, also saldoneutral (BB S. 15, 243; SP-RS S. 32/64) | Das Gesamtergebnis umfasst auch die Ergebnisse der Fonds im Eigenkapital (JB S. 355). **Eigene Folgerung:** Ausgaben aus dem Standortförderungsfonds wirken sich auf das Gesamtergebnis aus. |
+| Auszahlung | Aufwand, dem ein gleich grosser Ertrag aus dem jeweiligen dieser beiden gegenübersteht, also saldoneutral (BB S. 15, 243; SP-RS S. 32/64) | Das Gesamtergebnis umfasst auch die Ergebnisse der Fonds im Eigenkapital (JB S. 355). Ebenso die [Auslegung 08B zur HRM2-Fachempfehlung 08](https://www.srs-cspcp.ch/sites/default/files/pages/auslegung_08b_1.pdf) vom 15.12.2011. Im Budget 2027 belasten die gegenüber 2026 um 1.7 Mio. Fr. höheren Ausgaben des Standortförderungsfonds das Ergebnis (BB S. 16, 19). |
 
 Der SP-RS formulierte die Buchung 2024 als Annahme und für einen einzigen Fonds (SP-RS S. 32/64).
 
@@ -230,7 +232,20 @@ Der SP-RS formulierte die Buchung 2024 als Annahme und für einen einzigen Fonds
 - Beiträge werden nur auf Gesuch gewährt. Ausser bei der Elternzeit besteht **kein Anspruch** auf Leistungen (Standortförderungsgesetz, § 5l). Das Finanzhaushaltgesetz verlangt für das Fremdkapital eine Verpflichtung gegenüber Dritten (§ 42 Abs. 3). Worin sie hier besteht, ist offen.
 - Der Regierungsrat entscheidet über die Höhe der jährlichen Äufnung innerhalb von 150–500 Mio. Fr. und über die Entnahmen (Standortförderungsgesetz, § 5k Abs. 2–4).
 - Für die Zuordnung zum Fremdkapital spricht, dass das Gesetz den Zweck festlegt und eine Mindestäufnung von 150 Mio. Fr. vorschreibt (§§ 5e–5g, 5j, 5k). Ob das genügt, ist hier nicht beurteilt.
-- Nicht geprüft: die Fachempfehlungen zum Rechnungslegungsmodell HRM2 und die Finanzhaushaltverordnung.
+- Nicht geprüft: die Finanzhaushaltverordnung.
+
+### 5.5 Was die HRM2-Empfehlungen sagen
+
+Quelle: Schweizerisches Rechnungslegungsgremium für den öffentlichen Sektor (SRS-CSPCP).
+
+| Aussage | Quelle |
+|---|---|
+| «Spezialfinanzierungen (und Spezialfonds) werden dem Eigenkapital zugeordnet, wenn für sie (1) die Rechtsgrundlage vom eigenen Gemeinwesen geändert werden kann oder (2) die Rechtsgrundlage zwar auf übergeordnetem Recht basiert, dieses aber dem eigenen Gemeinwesen einen erheblichen Gestaltungsspielraum offen lässt.» | [Fachempfehlung 08](https://www.srs-cspcp.ch/sites/default/files/pages/fe_08_0.pdf), Ziff. 7, Fassung 25.01.2008, S. 2; gleichlautend im [Handbuch HRM2](https://www.srs-cspcp.ch/sites/default/files/pages/2024-01-01-handbuch-hrm2-2.-auflage_7.pdf) |
+| Als Beispiele für Spezialfinanzierungen im Fremdkapital auf Kantonsebene nennt sie Sportfonds und Lotteriefonds. | Fachempfehlung 08, Tabelle 08-1, S. 3 |
+| Bei Fonds werden in der Regel Erträge oder allgemeine Staatsmittel ohne kausalen Zusammenhang mit dem Verwendungszweck gesetzlich zweckgebunden (Beschrieb der Konten für Fonds im Fremdkapital). | [Handbuch HRM2](https://www.srs-cspcp.ch/sites/default/files/pages/2024-01-01-handbuch-hrm2-2.-auflage_7.pdf), Anhang A, S. 21 |
+
+- **Befund (eigene Folgerung):** Das Standortförderungsgesetz ist kantonales Recht, das der Kanton selbst ändern kann. **Nach dem Wortlaut von Ziff. 7 Punkt 1 gehörten der Fonds für Innovation und der Fonds für Gesellschaft und Umwelt ins Eigenkapital.** Geführt werden sie im Fremdkapital (JB S. 384, 387).
+- **Vorbehalte:** Es sind Fachempfehlungen. Ob und wie weit sie für Basel-Stadt verbindlich sind, wurde nicht geprüft. Das Finanzhaushaltgesetz (§ 42) und die Jahresrechnung verwenden andere Kriterien (Abschnitt 5.1). Die Jahresrechnung nennt für die Umstellung 2013 «HRM2/IPSAS» (JB S. 355); IPSAS wurde nicht geprüft. Ob eine überarbeitete Fassung der Empfehlung in Vorbereitung ist, wurde nicht geprüft. Eine Begründung der Verwaltung oder der Finanzkontrolle liegt hier nicht vor.
 
 ## 6. Vollständige Bestandesliste per 31.12.2025
 
