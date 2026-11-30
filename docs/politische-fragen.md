@@ -52,6 +52,7 @@ Die Nummern laufen über beide Listen gemeinsam und bleiben bestehen. Ansatzpunk
 | Nr. | Frage | Herkunft | Status | Aufgenommen |
 |---|---|---|---|---|
 | 48 | **Liegenschaftsrendite:** Wie hoch soll die «angemessene Rendite» der Liegenschaften im Finanzvermögen sein, wer legt das fest, und wie wird sie gegenüber dem Ziel von preisgünstigem Wohnraum gewichtet? [Details](#details-zu-frage-48) | Gespräch, BB S. 301 | offen; keine bezifferte Vorgabe gefunden | 30.11.2026 |
+| 49 | **Standortpaket und Wohnen:** Soll der Kanton den Fonds für Innovation und den Fonds für Gesellschaft und Umwelt tiefer äufnen, um bei den Liegenschaften im Finanzvermögen auf Ertrag zu verzichten und Wohnraum günstiger anzubieten? [Ansatzpunkte](#ansatzpunkte-zu-frage-49) | Gespräch, BB S. 302 | offen | 30.11.2026 |
 
 ## Details zu Frage 1
 
@@ -126,3 +127,17 @@ Die Nummern laufen über beide Listen gemeinsam und bleiben bestehen. Ansatzpunk
 | Die fünf strategischen Grundsätze bilden keine Priorisierung ab; eine Zahl zur Gewichtung gegenüber der Rendite wurde nicht gefunden | IMS-FV S. 4 |
 
 **Noch zu prüfen:** Gibt es Beschlüsse des Regierungsrats mit einer Zielrendite oder Vorstösse im Grossen Rat dazu? Wie wird die Rendite bei einzelnen Mieten und Baurechtszinsen angewendet? Gilt eine überarbeitete Strategie (laut IMS-FV S. 3 mindestens alle vier Jahre zu überprüfen)?
+
+## Ansatzpunkte zu Frage 49
+
+| Befund | Fundstelle |
+|---|---|
+| Liegenschaften Finanzvermögen, Budget 2027: Finanzertrag 204.3, Finanzaufwand 88.2, Ergebnis 116.1 Mio. Fr. (2026: 101.1) | BB S. 302 |
+| Erwartete Bewertungserfolge sind netto im Ertrag budgetiert; ihre Höhe wurde im BB nicht gefunden (Textsuche «Bewertungs…»). Die 116.1 Mio. Fr. sind daher nicht als verfügbarer Mietüberschuss zu lesen. | BB S. 302 |
+| Äufnung 2027: 500 Mio. Fr.; gesetzlicher Rahmen 150–500 Mio. Fr.; fester Schlüssel 80 % Fonds für Innovation, 20 % Fonds für Gesellschaft und Umwelt. Eine einseitige Kürzung bei einem der beiden bräuchte eine Gesetzesänderung (eigene Folgerung). | BB S. 32; Standortförderungsgesetz, § 5k |
+| Die Äufnung belastet das Ergebnis. Eine Bindung der frei werdenden Mittel an das Wohnen wurde in § 5k nicht gefunden; der Zusammenhang läuft über das Gesamtergebnis (eigene Folgerung). | BB S. 15; Standortförderungsgesetz, § 5k |
+| Gesamtergebnis 2027: +43.2; 2028–2030: −67.7 / −72.5 / −98.2 Mio. Fr. Andere Verwendungen stehen in Konkurrenz. | BB S. 32 |
+| Mietzinsvorgaben und Rendite: siehe [Details zu Frage 48](#details-zu-frage-48) | |
+
+**Noch zu prüfen:** Höhe der budgetierten Bewertungserfolge; Anteil der Wohnungen am Ertrag; Mietausfall je Szenario; Zuständigkeit für Mietzinsvorgaben.
+
