@@ -16,7 +16,8 @@ Budget 2027 Basel-Stadt aus linker Perspektive prüfen. Die Person stellt laufen
   - `grundlagen/standortpaket-foerderbeitraege.md` (Zugang, Berechnung, Verwendung)
   - `politische-fragen.md`, `technische-fragen.md`, `kritische-fragen.md` (Kurzfassung), `offene-fragen.md` (Wegweiser)
   - `kuerzel.md`
-- **Zuletzt:** Fragen auf einer Seite verdichtet, dann in politische (15) und technische (32) aufgeteilt. Nr. 1 und 47 auf Wunsch zu den politischen verschoben (Nr. 1 samt Details). Nr. 41 ist beantwortet.
+- **Zuletzt:** Fragen auf einer Seite verdichtet, dann in politische und technische aufgeteilt (Stand: 16 politische, 32 technische). Nr. 1 und 47 auf Wunsch zu den politischen verschoben (Nr. 1 samt Details). Nr. 41 ist beantwortet.
+- **Frage 48 «Liegenschaftsrendite»** (auf ausdrücklichen Wunsch), Details in `politische-fragen.md`: «angemessene Rendite» steht in der Verordnung zum Finanzhaushaltgesetz, § 54, und in der Immobilienstrategie, S. 3; Budgetbericht, S. 301, und Jahresbericht 2025, S. 325, verweisen auf das Gesetz, in dessen durchsuchten Fassungen «Rendite» nicht vorkommt. Keine bezifferte Vorgabe gefunden. Total Return 2025: 3.4 % (Budgetbericht, S. 303) gegenüber 3.6 % (Jahresbericht Immobilien Finanzvermögen 2025, S. 17, 20). Nächste freie Nummer: 49.
 
 ## Entscheide und Vorgaben der Person
 Die dauerhaften Regeln stehen in `CLAUDE.md` (u. a. keine Sammelbezeichnungen für Fonds, jede Quelle eindeutig, in Antworten ausgeschrieben, HRM2-Quellen mit Link, Korrekturen sofort einpflegen, sofort pushen). Subagenten nur auf ausdrücklichen Wunsch.
@@ -34,7 +35,7 @@ Seitenzahlen sind die gedruckten.
 - Budgetbericht, S. 172, Zahlen in 1'000 Fr., Budget 2027: Entgelte 22'314.2, Personalaufwand −16'909.8, Sach- und Betriebsaufwand −6'325.0, Ergebnis −920.6 (Rechnung 2025: −712.8; Budget 2026: −883.1). Keine Abschreibungen ausgewiesen, Finanzergebnis null.
 - Entgelte enthalten Bewirtschaftungshonorare und Mieterträge; Aufteilung steht dort nicht.
 - Liegenschaften stehen in eigenen Rechnungen: Finanzvermögen Ergebnis +116.1 Mio. Fr. (Ertrag 204.3, Aufwand 88.2; Budgetbericht, S. 301; Ertrag enthält auch netto budgetierte Bewertungsgewinne); Verwaltungsvermögen −5.8 Mio. Fr. (Budgetbericht, S. 293).
-- **Nachtrag:** Auf Wunsch als Frage 48 «Liegenschaftsrendite» in die politischen Fragen aufgenommen (Details dort). Nächste freie Nummer: 49.
+- Dazu gehört Frage 48 (siehe «Erledigtes»).
 
 ### Sparen 2027 mit Verweis auf Defizite 2028–2030?
 - Kein Beleg gefunden, dass der Regierungsrat eine Kürzung ausdrücklich so begründet.
@@ -47,10 +48,13 @@ Seitenzahlen sind die gedruckten.
 - Grenze: Stichwortsuche in Budgetbericht, Bericht der Finanzkommission samt Mitberichten und Medienmitteilung, nur ausgewählte Stellen gelesen.
 - Vorgeschlagene Fragen an den Regierungsrat (eigene): Was wurde wegen Generelle Aufgabenüberprüfung oder Finanzplan nicht beantragt, verschoben oder gekürzt? Wie hoch ist das Entlastungsziel, gibt es Vorgaben je Departement?
 
+## Entscheid zu den Fotos (30.11.2026)
+- Wortlaut der Person: «"Fotos" sind okay, sie werden ja nicht publiziert.»
+- Sachstand dazu: Auf der Website (GitHub Pages, nur `docs/`) erscheint die Wahlplattform nicht. Die Datei `sources/BastA-Wahlplattform 2026.pdf` ist aber im öffentlichen Repository versioniert (Git LFS). Darauf in der Antwort hingewiesen; an der Datei nichts geändert.
+
 ## Offene Punkte
 - Kurzfassung `kritische-fragen.md`: «alle vorhergehenden Fragen» wurde als gesamte Liste verstanden; kein Widerspruch der Person. Ausdruck auf einer Seite nicht geprüft.
 - Zuordnung politisch/technisch ist Claudes Einschätzung; korrigiert wurden bisher nur Nr. 1 und 47.
-- Frühere Meldung: Die Wahlplattform im öffentlichen Repository enthält Fotos mit erkennbaren Personen. Die Person ist darauf nicht eigens eingegangen; allgemein hielt sie fest, es gebe soweit keine schützenswerten Daten (Wortlaut-Regel in `CLAUDE.md`).
 - Inhaltlich offene Fragen: `docs/politische-fragen.md`, `docs/technische-fragen.md`.
 
 ## Nächste Schritte
