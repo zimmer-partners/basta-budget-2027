@@ -15,6 +15,7 @@ Verzeichnis der Kürzel, mit denen in diesem Projekt Dokumente zitiert werden. N
 | Kürzel | Dokument | Seitenangabe | Ablage / Zugang |
 |---|---|---|---|
 | **BB** | Budgetbericht Kanton Basel-Stadt 2027, Bericht des Regierungsrats an den Grossen Rat. Der enthaltene Grossratsbeschluss ist ein Entwurf. | gedruckte Seitenzahl | `sources/` |
+| – | Anhang zum Budgetbericht 2027 (Zahlen auf Kontoebene je Departement und Dienststelle); ohne Kürzel, ausgeschrieben zitiert | gedruckte Seitenzahl, z. B. «Seite 092» (an den ausgewerteten Seiten gleich der PDF-Seite) | `sources/`; [media.bs.ch](https://media.bs.ch/original_file/f6ac9d44580cf1dc5c453e0406e8b23ca4a0ecc6/anhang-zum-budgetbericht-2027.pdf) |
 | **FKom-Bericht** | Bericht der Finanzkommission zum Budget 2027 mit Mitbericht der Bildungs- und Kulturkommission, 26.5533.01, 19.11.2026 | «Seite n/72» | `sources/` (identische Kopien in `archive/`); [bs-docs](https://bs-docs.oio.ch/pdf/26.5533.01) |
 | **MM-Budget** | Medienmitteilung des Regierungsrats zum Budget 2027, 10.09.2026 | noch ohne Seitenzitat | `archive/` |
 
@@ -61,7 +62,6 @@ Schweizerisches Rechnungslegungsgremium für den öffentlichen Sektor (SRS-CSPCP
 | Kürzel | Dokument | Seitenangabe | Ablage / Zugang |
 |---|---|---|---|
 | **JB** | Jahresbericht 2025 des Kantons Basel-Stadt, mit Jahresrechnung | gedruckte Seitenzahl (PDF-Seite = gedruckte Seite + 2, an den zitierten Seiten geprüft) | [media.bs.ch](https://media.bs.ch/original_file/fc85e1a406f662bdb998217907f5f195e0f74029/jahresbericht-2025.pdf); [Übersichtsseite](https://www.bs.ch/regierungsrat/berichte-des-regierungsrates) |
-| – | Anhänge zum Budgetbericht 2027 | bisher nicht zitiert; nur nach «Fonds» durchsucht (kein Treffer) | [media.bs.ch](https://media.bs.ch/original_file/f6ac9d44580cf1dc5c453e0406e8b23ca4a0ecc6/anhang-zum-budgetbericht-2027.pdf) |
 
 ## Immobilien im Finanzvermögen
 
